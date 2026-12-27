@@ -2,11 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Stadium Explorer</title>
-    <meta name="description" content="A map of the current and former homes of teams in the NFL, MLB, NBA, NHL, MLS, WNBA and NWSL." />
-    <meta name="theme-color" content="#14402e" />
+    <meta name="description" content="A map of the current and former homes of teams in the NFL, MLB, NBA, NHL, MLS, WNBA and NWSL, and the routes teams took between cities." />
+    <meta name="theme-color" content="#dfe4f2" />
+    <meta property="og:title" content="Stadium Explorer" />
+    <meta property="og:description" content="Where teams in seven leagues play now, where they used to, and the routes they took between cities." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://d-kilc.github.io/stadium-explorer/" />
+    <meta property="og:image" content="https://d-kilc.github.io/stadium-explorer/preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Paint the right background before anything loads. src/theme.ts sets the rest. -->
+    <style>
+      html { background: #dfe4f2 }
+      html[data-theme='dark'] { background: #12132c }
+    </style>
+    <script>
+      try { var t = localStorage.getItem('theme') } catch (e) {}
+      document.documentElement.dataset.theme =
+        t === 'light' || t === 'dark' ? t : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    </script>
   </head>
   <body>
     <div id="root"></div>

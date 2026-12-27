@@ -1,40 +1,34 @@
-import { LEAGUE_COLORS, type League } from './venues'
+import { colorsOf, LEAGUE_COLORS, type Theme } from './theme'
+import type { League } from './venues'
+
+/** Pin geometry in a 22-unit box, shared with the inline SVG version in Pin.tsx. */
+export const PIN = { size: 22, edge: 10.5, now: { radius: 5.75, ring: 6.5 }, past: { radius: 6.5, ring: 2.6 } }
 
 export const pinId = (leagues: League[], current: boolean) => `${current ? 'now' : 'past'}-${leagues.join('-')}`
 
-/** A seating bowl seen from above: an oval ring split into one section per league. */
-export function drawPin(leagues: League[], current: boolean, ratio = 2): ImageData {
-  const w = current ? 26 : 20
-  const h = current ? 22 : 17
+/** A ring split into one section per league: thick for a current home, thin for a former one. */
+export function drawPin(leagues: League[], current: boolean, theme: Theme, ratio = 3): ImageData {
+  const { size, edge } = PIN
+  const { radius, ring } = current ? PIN.now : PIN.past
   const canvas = document.createElement('canvas')
-  canvas.width = w * ratio
-  canvas.height = h * ratio
+  canvas.width = canvas.height = size * ratio
   const ctx = canvas.getContext('2d')!
   ctx.scale(ratio, ratio)
+  ctx.translate(size / 2, size / 2)
 
-  const ellipse = (inset: number, from = 0, to = Math.PI * 2) =>
-    ctx.ellipse(w / 2, h / 2, w / 2 - inset, h / 2 - inset, 0, from, to)
-
-  ctx.fillStyle = '#ffffff'
+  ctx.fillStyle = colorsOf(theme).land
   ctx.beginPath()
-  ellipse(0.5)
+  ctx.arc(0, 0, current ? edge : edge - 1.4, 0, Math.PI * 2)
   ctx.fill()
 
-  const ring = current ? 5.5 : 3
   const step = (Math.PI * 2) / leagues.length
   ctx.lineWidth = ring
   leagues.forEach((league, i) => {
     const from = -Math.PI / 2 + i * step
-    ctx.strokeStyle = LEAGUE_COLORS[league]
+    ctx.strokeStyle = LEAGUE_COLORS[theme][league]
     ctx.beginPath()
-    ellipse(2 + ring / 2, from, from + step)
+    ctx.arc(0, 0, radius, from, from + step)
     ctx.stroke()
   })
-
-  ctx.lineWidth = 1
-  ctx.strokeStyle = 'rgba(16, 38, 28, 0.55)'
-  ctx.beginPath()
-  ellipse(0.5)
-  ctx.stroke()
   return ctx.getImageData(0, 0, canvas.width, canvas.height)
 }
