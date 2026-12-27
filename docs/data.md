@@ -69,7 +69,7 @@ Wikidata is missing many former homes, and it files most past stays under a team
 - **`names`** lists what a team used to be called, as `[name, last year used]`, oldest first. The build picks the name from the year the team left a venue.
 - **`sameTeam`** joins records that Wikidata keeps apart, such as the Montreal Expos and the Washington Nationals.
 
-The stays come from Wikipedia's lists of former venues, linked at the top of the file. The names were checked against each team's Wikipedia page in December 2026.
+Most stays come from Wikipedia's lists of former venues, linked at the top of the file. Start years for current homes, WNBA and NWSL stays, and all past names were checked against the team and venue pages on Wikipedia in December 2026.
 
 ## Fields in `stadiums.geojson`
 
@@ -99,7 +99,7 @@ Team counts are set at the top of `scripts/data.test.mjs`. Update them when a le
 
 ## Known gaps
 
-- Current homes were checked against Wikipedia in December 2026. Former homes were compared with Wikipedia's lists of former venues for the NFL, MLB, NBA, NHL and MLS. Dates for WNBA and NWSL former homes have had less checking.
+- Current homes were checked against Wikipedia in December 2026. Former homes were compared with Wikipedia's lists of former venues for the NFL, MLB, NBA, NHL and MLS. There is no such list for the WNBA and NWSL, so a former home could still be missing there.
 - Left out on purpose: one-off and occasional venues, 19th-century parks used for a season or two, most NFL teams that folded in the 1920s, and venues outside the US and Canada.
 - Only a team's main names are listed. Short-lived ones, like the Brooklyn Robins or Boston Bees, appear under the better-known name for that city.
 - Seasons in an earlier league, such as the AFL, count toward the present league when the team later joined it.
