@@ -62,7 +62,84 @@
     "Q868482": "Detroit",
     "Q3101733": "Tampa",
     "Q16251517": "Orchard Park",
-    "Q517545": "Washington, D.C."
+    "Q517545": "Washington, D.C.",
+    "Q2877349": "Tulsa",
+    "Q5123438": "Green Bay",
+    "Q5638587": "Green Bay",
+    "Q5491503": "Philadelphia",
+    "Q7303055": "Philadelphia",
+    "Q7051777": "Chicago",
+    "Q6645272": "Chicago",
+    "Q3299098": "Chicago",
+    "Q7109141": "Ottawa",
+    "Q7714219": "Ottawa",
+    "Q3389408": "Pittsburgh",
+    "Q1276360": "New York",
+    "Q7320897": "Providence",
+    "Q7573906": "Portsmouth",
+    "Q601596": "Irving",
+    "Q1536237": "New Orleans"
+  },
+  "metros": {
+    "Arlington, Texas": "Dallas",
+    "Auburn Hills, Michigan": "Detroit",
+    "Bloomington, Minnesota": "Minneapolis",
+    "Boyds, Maryland": "Washington, D.C.",
+    "Bridgeview, Illinois": "Chicago",
+    "Brooklyn, New York": "New York",
+    "Carson, California": "Los Angeles",
+    "Cary, North Carolina": "Raleigh",
+    "Centennial, Colorado": "Denver",
+    "Chester, Pennsylvania": "Philadelphia",
+    "College Park, Georgia": "Atlanta",
+    "Commack, New York": "New York",
+    "Commerce City, Colorado": "Denver",
+    "Cumberland, Georgia": "Atlanta",
+    "East Rutherford, New Jersey": "New York",
+    "Elmont, New York": "New York",
+    "Evanston, Illinois": "Chicago",
+    "Fort Lauderdale, Florida": "Miami",
+    "Fort Worth, Texas": "Dallas",
+    "Foxborough, Massachusetts": "Boston",
+    "Frisco, Texas": "Dallas",
+    "Glendale, Arizona": "Phoenix",
+    "Harrison, New Jersey": "New York",
+    "Inglewood, California": "Los Angeles",
+    "Landover, Maryland": "Washington, D.C.",
+    "Leesburg, Virginia": "Washington, D.C.",
+    "Lisle, Illinois": "Chicago",
+    "Manhattan, New York": "New York",
+    "Miami Gardens, Florida": "Miami",
+    "Naperville, Illinois": "Chicago",
+    "Newark, New Jersey": "New York",
+    "Orchard Park, New York": "Buffalo",
+    "Overland Park, Kansas": "Kansas City",
+    "Paradise, Nevada": "Las Vegas",
+    "Piscataway, New Jersey": "New York",
+    "Pontiac, Michigan": "Detroit",
+    "Queens, New York": "New York",
+    "Richfield, Ohio": "Cleveland",
+    "Rosemont, Illinois": "Chicago",
+    "Saint Paul, Minnesota": "Minneapolis",
+    "Sandy, Utah": "Salt Lake City",
+    "Santa Clara, California": "San Francisco",
+    "Somerville, Massachusetts": "Boston",
+    "St. Petersburg, Florida": "Tampa",
+    "Sunrise, Florida": "Miami",
+    "Tacoma, Washington": "Seattle",
+    "Teaneck, New Jersey": "New York",
+    "Tempe, Arizona": "Phoenix",
+    "The Bronx, New York": "New York",
+    "Tukwila, Washington": "Seattle",
+    "Uniondale, New York": "New York",
+    "University Park, Texas": "Dallas",
+    "West Hempstead, New York": "New York",
+    "West Sacramento, California": "Sacramento",
+    "White Plains, New York": "New York",
+    "Irving, Texas": "Dallas",
+    "Southlake, Texas": "Dallas",
+    "Pasadena, California": "Los Angeles",
+    "Anaheim, California": "Los Angeles"
   },
   "venues": {
     "Q253546": {
@@ -414,6 +491,40 @@
         "name": "Chase Stadium"
       },
       "why": "Name while in use"
+    },
+    "Q5330371": {
+      "set": {
+        "city": "New York",
+        "region": "New York",
+        "country": "United States"
+      },
+      "why": "Wikidata has no city or state"
+    },
+    "Q6645272": {
+      "set": {
+        "name": "Lake Front Park",
+        "closed": 1884
+      },
+      "why": "Same site as the 1871 grounds; the Cubs' park there was Lake Front Park"
+    },
+    "Q3299098": {
+      "set": {
+        "closed": 1915
+      },
+      "why": "The entry covers both West Side Parks; the second closed after 1915"
+    },
+    "Q7972104": {
+      "set": {
+        "name": "Washington Park",
+        "closed": 1912
+      },
+      "why": "The entry covers all three Washington Parks"
+    },
+    "Q1276360": {
+      "set": {
+        "opened": 1880
+      },
+      "why": "The entry covers every Polo Grounds; the first opened in 1880"
     }
   },
   "tenancies": [
@@ -660,6 +771,21 @@
       "team": "Quebec Bulldogs",
       "venue": "Q3413952",
       "why": "Rink closed before the club's only NHL season"
+    },
+    {
+      "team": "Hartford Whalers",
+      "venue": "Q919959",
+      "why": "WHA season, before the club joined the NHL"
+    },
+    {
+      "team": "Winnipeg Jets",
+      "venue": "Q1165024",
+      "why": "The first Jets, who became the Arizona Coyotes"
+    },
+    {
+      "team": "Boston Patriots",
+      "venue": "Q49136",
+      "why": "Listed with the franchise in team-history.json"
     }
   ]
 }

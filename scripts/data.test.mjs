@@ -49,12 +49,12 @@ test('dates are possible', () => {
     }
 })
 
-const REGIONS = new Set(`Alabama|Arizona|California|Colorado|Connecticut|Florida|Georgia|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maryland|Massachusetts|Michigan|Minnesota|Missouri|Nebraska|Nevada|New Jersey|New York|North Carolina|Ohio|Oklahoma|Oregon|Pennsylvania|Tennessee|Texas|Utah|Virginia|Washington|Washington, D.C.|Wisconsin|Alberta|British Columbia|Manitoba|Ontario|Quebec`.split('|'))
+const REGIONS = new Set(`Alabama|Arizona|California|Colorado|Connecticut|Florida|Georgia|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maryland|Massachusetts|Michigan|Minnesota|Missouri|Nebraska|Nevada|New Jersey|New York|North Carolina|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|Tennessee|Texas|Utah|Virginia|Washington|Washington, D.C.|Wisconsin|Alberta|British Columbia|Manitoba|Ontario|Quebec`.split('|'))
 
 test('regions are real, and cities are not just the state again', () => {
   for (const v of venues) {
     assert.ok(REGIONS.has(v.region), `${v.name}: ${v.region}`)
-    assert.ok(v.city !== v.region || v.region === 'Washington, D.C.', `${v.name}: ${v.city}`)
+    assert.ok(v.city !== v.region || ['Washington, D.C.', 'New York'].includes(v.region), `${v.name}: ${v.city}`)
     assert.doesNotMatch(v.city, / County$/, v.name)
   }
 })

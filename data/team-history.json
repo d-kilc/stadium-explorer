@@ -1,0 +1,1834 @@
+{
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_former_Major_League_Baseball_stadiums",
+  "https://en.wikipedia.org/wiki/List_of_former_NFL_stadiums",
+  "https://en.wikipedia.org/wiki/List_of_NBA_arenas",
+  "https://en.wikipedia.org/wiki/List_of_NHL_arenas",
+  "https://en.wikipedia.org/wiki/List_of_Major_League_Soccer_stadiums"
+ ],
+ "sameTeam": {
+  "MLB": {
+   "Boston Braves": "Atlanta Braves",
+   "Milwaukee Braves": "Atlanta Braves",
+   "Montreal Expos": "Washington Nationals",
+   "Oakland Athletics": "Athletics"
+  },
+  "NFL": {
+   "Boston Redskins": "Washington Commanders",
+   "Chicago Cardinals": "Arizona Cardinals"
+  },
+  "NBA": {
+   "Vancouver Grizzlies": "Memphis Grizzlies"
+  },
+  "NHL": {
+   "California Golden Seals": "Cleveland Barons",
+   "Minnesota North Stars": "Dallas Stars",
+   "Pittsburgh Pirates": "Philadelphia Quakers",
+   "Quebec Nordiques": "Colorado Avalanche"
+  }
+ },
+ "names": {
+  "MLB": {
+   "Athletics": [
+    [
+     "Philadelphia Athletics",
+     1954
+    ],
+    [
+     "Kansas City Athletics",
+     1967
+    ],
+    [
+     "Oakland Athletics",
+     2024
+    ]
+   ],
+   "Atlanta Braves": [
+    [
+     "Boston Braves",
+     1952
+    ],
+    [
+     "Milwaukee Braves",
+     1965
+    ]
+   ],
+   "Baltimore Orioles": [
+    [
+     "Milwaukee Brewers",
+     1901
+    ],
+    [
+     "St. Louis Browns",
+     1953
+    ]
+   ],
+   "Los Angeles Dodgers": [
+    [
+     "Brooklyn Dodgers",
+     1957
+    ]
+   ],
+   "San Francisco Giants": [
+    [
+     "New York Giants",
+     1957
+    ]
+   ],
+   "Minnesota Twins": [
+    [
+     "Washington Senators",
+     1960
+    ]
+   ],
+   "Texas Rangers": [
+    [
+     "Washington Senators",
+     1971
+    ]
+   ],
+   "Milwaukee Brewers": [
+    [
+     "Seattle Pilots",
+     1969
+    ]
+   ],
+   "Washington Nationals": [
+    [
+     "Montreal Expos",
+     2004
+    ]
+   ],
+   "Cleveland Guardians": [
+    [
+     "Cleveland Indians",
+     2021
+    ]
+   ],
+   "Houston Astros": [
+    [
+     "Houston Colt .45s",
+     1964
+    ]
+   ],
+   "New York Yankees": [
+    [
+     "New York Highlanders",
+     1912
+    ]
+   ],
+   "Chicago Cubs": [
+    [
+     "Chicago White Stockings",
+     1889
+    ]
+   ]
+  },
+  "NFL": {
+   "Arizona Cardinals": [
+    [
+     "Chicago Cardinals",
+     1959
+    ],
+    [
+     "St. Louis Cardinals",
+     1987
+    ]
+   ],
+   "Chicago Bears": [
+    [
+     "Decatur Staleys",
+     1920
+    ]
+   ],
+   "Detroit Lions": [
+    [
+     "Portsmouth Spartans",
+     1933
+    ]
+   ],
+   "Indianapolis Colts": [
+    [
+     "Baltimore Colts",
+     1983
+    ]
+   ],
+   "Kansas City Chiefs": [
+    [
+     "Dallas Texans",
+     1962
+    ]
+   ],
+   "Las Vegas Raiders": [
+    [
+     "Oakland Raiders",
+     1981
+    ],
+    [
+     "Los Angeles Raiders",
+     1994
+    ],
+    [
+     "Oakland Raiders",
+     2019
+    ]
+   ],
+   "Los Angeles Chargers": [
+    [
+     "Los Angeles Chargers",
+     1960
+    ],
+    [
+     "San Diego Chargers",
+     2016
+    ]
+   ],
+   "Los Angeles Rams": [
+    [
+     "Cleveland Rams",
+     1945
+    ],
+    [
+     "Los Angeles Rams",
+     1994
+    ],
+    [
+     "St. Louis Rams",
+     2015
+    ]
+   ],
+   "New England Patriots": [
+    [
+     "Boston Patriots",
+     1970
+    ]
+   ],
+   "Tennessee Titans": [
+    [
+     "Houston Oilers",
+     1996
+    ],
+    [
+     "Tennessee Oilers",
+     1998
+    ]
+   ],
+   "Washington Commanders": [
+    [
+     "Boston Braves",
+     1932
+    ],
+    [
+     "Boston Redskins",
+     1936
+    ],
+    [
+     "Washington Redskins",
+     2019
+    ]
+   ]
+  },
+  "NBA": {
+   "Atlanta Hawks": [
+    [
+     "Tri-Cities Blackhawks",
+     1951
+    ],
+    [
+     "Milwaukee Hawks",
+     1955
+    ],
+    [
+     "St. Louis Hawks",
+     1968
+    ]
+   ],
+   "Brooklyn Nets": [
+    [
+     "New Jersey Americans",
+     1968
+    ],
+    [
+     "New York Nets",
+     1977
+    ],
+    [
+     "New Jersey Nets",
+     2012
+    ]
+   ],
+   "Charlotte Hornets": [
+    [
+     "Charlotte Hornets",
+     2002
+    ],
+    [
+     "Charlotte Bobcats",
+     2014
+    ]
+   ],
+   "Detroit Pistons": [
+    [
+     "Fort Wayne Pistons",
+     1957
+    ]
+   ],
+   "Golden State Warriors": [
+    [
+     "Philadelphia Warriors",
+     1962
+    ],
+    [
+     "San Francisco Warriors",
+     1971
+    ]
+   ],
+   "Houston Rockets": [
+    [
+     "San Diego Rockets",
+     1971
+    ]
+   ],
+   "Los Angeles Clippers": [
+    [
+     "Buffalo Braves",
+     1978
+    ],
+    [
+     "San Diego Clippers",
+     1984
+    ]
+   ],
+   "Los Angeles Lakers": [
+    [
+     "Minneapolis Lakers",
+     1960
+    ]
+   ],
+   "Memphis Grizzlies": [
+    [
+     "Vancouver Grizzlies",
+     2001
+    ]
+   ],
+   "New Orleans Pelicans": [
+    [
+     "New Orleans Hornets",
+     2013
+    ]
+   ],
+   "Oklahoma City Thunder": [
+    [
+     "Seattle SuperSonics",
+     2008
+    ]
+   ],
+   "Philadelphia 76ers": [
+    [
+     "Syracuse Nationals",
+     1963
+    ]
+   ],
+   "Sacramento Kings": [
+    [
+     "Rochester Royals",
+     1957
+    ],
+    [
+     "Cincinnati Royals",
+     1972
+    ],
+    [
+     "Kansas City Kings",
+     1985
+    ]
+   ],
+   "San Antonio Spurs": [
+    [
+     "Dallas Chaparrals",
+     1973
+    ]
+   ],
+   "Utah Jazz": [
+    [
+     "New Orleans Jazz",
+     1979
+    ]
+   ],
+   "Washington Wizards": [
+    [
+     "Chicago Packers",
+     1962
+    ],
+    [
+     "Chicago Zephyrs",
+     1963
+    ],
+    [
+     "Baltimore Bullets",
+     1973
+    ],
+    [
+     "Washington Bullets",
+     1997
+    ]
+   ]
+  },
+  "NHL": {
+   "Arizona Coyotes": [
+    [
+     "Winnipeg Jets",
+     1996
+    ],
+    [
+     "Phoenix Coyotes",
+     2014
+    ]
+   ],
+   "Calgary Flames": [
+    [
+     "Atlanta Flames",
+     1980
+    ]
+   ],
+   "Carolina Hurricanes": [
+    [
+     "Hartford Whalers",
+     1997
+    ]
+   ],
+   "Cleveland Barons": [
+    [
+     "California Golden Seals",
+     1976
+    ]
+   ],
+   "Colorado Avalanche": [
+    [
+     "Quebec Nordiques",
+     1995
+    ]
+   ],
+   "Dallas Stars": [
+    [
+     "Minnesota North Stars",
+     1993
+    ]
+   ],
+   "Hamilton Tigers": [
+    [
+     "Quebec Bulldogs",
+     1920
+    ]
+   ],
+   "New Jersey Devils": [
+    [
+     "Kansas City Scouts",
+     1976
+    ],
+    [
+     "Colorado Rockies",
+     1982
+    ]
+   ],
+   "Philadelphia Quakers": [
+    [
+     "Pittsburgh Pirates",
+     1930
+    ]
+   ],
+   "St. Louis Eagles": [
+    [
+     "Ottawa Senators",
+     1934
+    ]
+   ],
+   "Winnipeg Jets": [
+    [
+     "Atlanta Thrashers",
+     2011
+    ]
+   ]
+  },
+  "MLS": {
+   "FC Dallas": [
+    [
+     "Dallas Burn",
+     2005
+    ]
+   ],
+   "Sporting Kansas City": [
+    [
+     "Kansas City Wizards",
+     2010
+    ]
+   ],
+   "Red Bull New York": [
+    [
+     "MetroStars",
+     2005
+    ]
+   ]
+  },
+  "WNBA": {
+   "Connecticut Sun": [
+    [
+     "Orlando Miracle",
+     2002
+    ]
+   ],
+   "Dallas Wings": [
+    [
+     "Detroit Shock",
+     2009
+    ],
+    [
+     "Tulsa Shock",
+     2015
+    ]
+   ],
+   "Las Vegas Aces": [
+    [
+     "Utah Starzz",
+     2002
+    ],
+    [
+     "San Antonio Stars",
+     2017
+    ]
+   ]
+  }
+ },
+ "stays": [
+  {
+   "league": "MLB",
+   "team": "Texas Rangers",
+   "venue": "Q153312",
+   "start": 1962,
+   "end": 1971
+  },
+  {
+   "league": "MLB",
+   "team": "Texas Rangers",
+   "venue": "Q2861657",
+   "start": 1972,
+   "end": 1993
+  },
+  {
+   "league": "MLB",
+   "team": "Los Angeles Dodgers",
+   "venue": "Q5330371",
+   "start": 1891,
+   "end": 1897
+  },
+  {
+   "league": "MLB",
+   "team": "Los Angeles Dodgers",
+   "venue": "Q7972104",
+   "start": 1898,
+   "end": 1912
+  },
+  {
+   "league": "MLB",
+   "team": "Los Angeles Dodgers",
+   "venue": "Q1278537",
+   "start": 1913,
+   "end": 1957
+  },
+  {
+   "league": "MLB",
+   "team": "Los Angeles Dodgers",
+   "venue": "Q849784",
+   "start": 1958,
+   "end": 1961
+  },
+  {
+   "league": "MLB",
+   "team": "San Francisco Giants",
+   "venue": "Q1276360",
+   "start": 1883,
+   "end": 1957
+  },
+  {
+   "league": "MLB",
+   "team": "San Francisco Giants",
+   "venue": "Q7440659",
+   "start": 1958,
+   "end": 1959
+  },
+  {
+   "league": "MLB",
+   "team": "San Francisco Giants",
+   "venue": "Q1033076",
+   "start": 1960,
+   "end": 1999
+  },
+  {
+   "league": "MLB",
+   "team": "New York Mets",
+   "venue": "Q1276360",
+   "start": 1962,
+   "end": 1963
+  },
+  {
+   "league": "MLB",
+   "team": "New York Mets",
+   "venue": "Q1056326",
+   "start": 1964,
+   "end": 2008
+  },
+  {
+   "league": "MLB",
+   "team": "Athletics",
+   "venue": "Q5149784",
+   "start": 1901,
+   "end": 1908
+  },
+  {
+   "league": "MLB",
+   "team": "Athletics",
+   "venue": "Q7496044",
+   "start": 1909,
+   "end": 1954
+  },
+  {
+   "league": "MLB",
+   "team": "Athletics",
+   "venue": "Q6936283",
+   "start": 1955,
+   "end": 1967
+  },
+  {
+   "league": "MLB",
+   "team": "Athletics",
+   "venue": "Q1147732",
+   "start": 1968,
+   "end": 2024
+  },
+  {
+   "league": "MLB",
+   "team": "Philadelphia Phillies",
+   "venue": "Q7303055",
+   "start": 1883,
+   "end": 1886
+  },
+  {
+   "league": "MLB",
+   "team": "Philadelphia Phillies",
+   "venue": "Q4849117",
+   "start": 1887,
+   "end": 1938
+  },
+  {
+   "league": "MLB",
+   "team": "Philadelphia Phillies",
+   "venue": "Q7496044",
+   "start": 1938,
+   "end": 1970
+  },
+  {
+   "league": "MLB",
+   "team": "Philadelphia Phillies",
+   "venue": "Q1545870",
+   "start": 1971,
+   "end": 2003
+  },
+  {
+   "league": "MLB",
+   "team": "Chicago Cubs",
+   "venue": "Q4631707",
+   "start": 1876,
+   "end": 1877
+  },
+  {
+   "league": "MLB",
+   "team": "Chicago Cubs",
+   "venue": "Q6645272",
+   "start": 1878,
+   "end": 1884
+  },
+  {
+   "league": "MLB",
+   "team": "Chicago Cubs",
+   "venue": "Q3299098",
+   "start": 1885,
+   "end": 1915
+  },
+  {
+   "league": "MLB",
+   "team": "Chicago White Sox",
+   "venue": "Q7568485",
+   "start": 1901,
+   "end": 1910
+  },
+  {
+   "league": "MLB",
+   "team": "Chicago White Sox",
+   "venue": "Q1114772",
+   "start": 1910,
+   "end": 1990
+  },
+  {
+   "league": "MLB",
+   "team": "Cleveland Guardians",
+   "venue": "Q870897",
+   "start": 1901,
+   "end": 1946
+  },
+  {
+   "league": "MLB",
+   "team": "Cleveland Guardians",
+   "venue": "Q2113078",
+   "start": 1932,
+   "end": 1993
+  },
+  {
+   "league": "MLB",
+   "team": "Colorado Rockies",
+   "venue": "Q1934586",
+   "start": 1993,
+   "end": 1994
+  },
+  {
+   "league": "MLB",
+   "team": "Detroit Tigers",
+   "venue": "Q4889724",
+   "start": 1901,
+   "end": 1911
+  },
+  {
+   "league": "MLB",
+   "team": "Detroit Tigers",
+   "venue": "Q1750255",
+   "start": 1912,
+   "end": 1999
+  },
+  {
+   "league": "MLB",
+   "team": "Houston Astros",
+   "venue": "Q5149429",
+   "start": 1962,
+   "end": 1964
+  },
+  {
+   "league": "MLB",
+   "team": "Houston Astros",
+   "venue": "Q1025406",
+   "start": 1965,
+   "end": 1999
+  },
+  {
+   "league": "MLB",
+   "team": "Kansas City Royals",
+   "venue": "Q6936283",
+   "start": 1969,
+   "end": 1972
+  },
+  {
+   "league": "MLB",
+   "team": "Los Angeles Angels",
+   "venue": "Q3297716",
+   "start": 1961,
+   "end": 1961
+  },
+  {
+   "league": "MLB",
+   "team": "Milwaukee Brewers",
+   "venue": "Q6127401",
+   "start": 1969,
+   "end": 1969
+  },
+  {
+   "league": "MLB",
+   "team": "St. Louis Cardinals",
+   "venue": "Q11350605",
+   "start": 1893,
+   "end": 1920
+  },
+  {
+   "league": "MLB",
+   "team": "St. Louis Cardinals",
+   "venue": "Q7579980",
+   "start": 1920,
+   "end": 1966
+  },
+  {
+   "league": "MLB",
+   "team": "St. Louis Cardinals",
+   "venue": "Q1017286",
+   "start": 1966,
+   "end": 2005
+  },
+  {
+   "league": "MLB",
+   "team": "San Diego Padres",
+   "venue": "Q956072",
+   "start": 1969,
+   "end": 2003
+  },
+  {
+   "league": "MLB",
+   "team": "Toronto Blue Jays",
+   "venue": "Q1383747",
+   "start": 1977,
+   "end": 1989
+  },
+  {
+   "league": "MLB",
+   "team": "Toronto Blue Jays",
+   "venue": "Q2981192",
+   "start": 2020,
+   "end": 2021
+  },
+  {
+   "league": "NFL",
+   "team": "Arizona Cardinals",
+   "venue": "Q7051777",
+   "start": 1926,
+   "end": 1928
+  },
+  {
+   "league": "NFL",
+   "team": "Arizona Cardinals",
+   "venue": "Q1052807",
+   "start": 1931,
+   "end": 1938
+  },
+  {
+   "league": "NFL",
+   "team": "Atlanta Falcons",
+   "venue": "Q641243",
+   "start": 1966,
+   "end": 1991
+  },
+  {
+   "league": "NFL",
+   "team": "Buffalo Bills",
+   "venue": "Q7968482",
+   "start": 1960,
+   "end": 1972
+  },
+  {
+   "league": "NFL",
+   "team": "Cincinnati Bengals",
+   "venue": "Q153824",
+   "start": 1970,
+   "end": 1999
+  },
+  {
+   "league": "NFL",
+   "team": "Dallas Cowboys",
+   "venue": "Q1136764",
+   "start": 1960,
+   "end": 1971
+  },
+  {
+   "league": "NFL",
+   "team": "Dallas Cowboys",
+   "venue": "Q601596",
+   "start": 1971,
+   "end": 2008
+  },
+  {
+   "league": "NFL",
+   "team": "Denver Broncos",
+   "venue": "Q1934586",
+   "start": 1960,
+   "end": 2000
+  },
+  {
+   "league": "NFL",
+   "team": "Detroit Lions",
+   "venue": "Q7573906",
+   "start": 1930,
+   "end": 1933
+  },
+  {
+   "league": "NFL",
+   "team": "Detroit Lions",
+   "venue": "Q7895339",
+   "start": 1934,
+   "end": 1937
+  },
+  {
+   "league": "NFL",
+   "team": "Detroit Lions",
+   "venue": "Q1750255",
+   "start": 1938,
+   "end": 1974
+  },
+  {
+   "league": "NFL",
+   "team": "Detroit Lions",
+   "venue": "Q211662",
+   "start": 1975,
+   "end": 2001
+  },
+  {
+   "league": "NFL",
+   "team": "Green Bay Packers",
+   "venue": "Q5638587",
+   "start": 1921,
+   "end": 1922
+  },
+  {
+   "league": "NFL",
+   "team": "Green Bay Packers",
+   "venue": "Q4883953",
+   "start": 1923,
+   "end": 1924
+  },
+  {
+   "league": "NFL",
+   "team": "Green Bay Packers",
+   "venue": "Q5123438",
+   "start": 1925,
+   "end": 1956
+  },
+  {
+   "league": "NFL",
+   "team": "Green Bay Packers",
+   "venue": "Q3314569",
+   "start": 1953,
+   "end": 1994
+  },
+  {
+   "league": "NFL",
+   "team": "Kansas City Chiefs",
+   "venue": "Q1136764",
+   "start": 1960,
+   "end": 1962
+  },
+  {
+   "league": "NFL",
+   "team": "Los Angeles Rams",
+   "venue": "Q2113078",
+   "start": 1939,
+   "end": 1941
+  },
+  {
+   "league": "NFL",
+   "team": "Los Angeles Rams",
+   "venue": "Q870897",
+   "start": 1944,
+   "end": 1945
+  },
+  {
+   "league": "NFL",
+   "team": "Los Angeles Rams",
+   "venue": "Q531897",
+   "start": 1980,
+   "end": 1994
+  },
+  {
+   "league": "NFL",
+   "team": "Miami Dolphins",
+   "venue": "Q619512",
+   "start": 1966,
+   "end": 1986
+  },
+  {
+   "league": "NFL",
+   "team": "New England Patriots",
+   "venue": "Q1587879",
+   "start": 1970,
+   "end": 1970
+  },
+  {
+   "league": "NFL",
+   "team": "New England Patriots",
+   "venue": "Q339850",
+   "start": 1971,
+   "end": 2001
+  },
+  {
+   "league": "NFL",
+   "team": "New Orleans Saints",
+   "venue": "Q1536237",
+   "start": 1967,
+   "end": 1974
+  },
+  {
+   "league": "NFL",
+   "team": "New York Giants",
+   "venue": "Q1276360",
+   "start": 1925,
+   "end": 1955
+  },
+  {
+   "league": "NFL",
+   "team": "New York Giants",
+   "venue": "Q675214",
+   "start": 1956,
+   "end": 1973
+  },
+  {
+   "league": "NFL",
+   "team": "New York Giants",
+   "venue": "Q375365",
+   "start": 1976,
+   "end": 2009
+  },
+  {
+   "league": "NFL",
+   "team": "New York Jets",
+   "venue": "Q1276360",
+   "start": 1960,
+   "end": 1963
+  },
+  {
+   "league": "NFL",
+   "team": "New York Jets",
+   "venue": "Q1056326",
+   "start": 1964,
+   "end": 1983
+  },
+  {
+   "league": "NFL",
+   "team": "New York Jets",
+   "venue": "Q375365",
+   "start": 1984,
+   "end": 2009
+  },
+  {
+   "league": "NFL",
+   "team": "Philadelphia Eagles",
+   "venue": "Q4849117",
+   "start": 1933,
+   "end": 1935
+  },
+  {
+   "league": "NFL",
+   "team": "Philadelphia Eagles",
+   "venue": "Q2390739",
+   "start": 1936,
+   "end": 1939
+  },
+  {
+   "league": "NFL",
+   "team": "Philadelphia Eagles",
+   "venue": "Q7496044",
+   "start": 1940,
+   "end": 1957
+  },
+  {
+   "league": "NFL",
+   "team": "Philadelphia Eagles",
+   "venue": "Q5491503",
+   "start": 1958,
+   "end": 1970
+  },
+  {
+   "league": "NFL",
+   "team": "Philadelphia Eagles",
+   "venue": "Q1545870",
+   "start": 1971,
+   "end": 2002
+  },
+  {
+   "league": "NFL",
+   "team": "Pittsburgh Steelers",
+   "venue": "Q1963954",
+   "start": 1933,
+   "end": 1963
+  },
+  {
+   "league": "NFL",
+   "team": "Pittsburgh Steelers",
+   "venue": "Q3389408",
+   "start": 1958,
+   "end": 1969
+  },
+  {
+   "league": "NFL",
+   "team": "San Francisco 49ers",
+   "venue": "Q4263361",
+   "start": 1946,
+   "end": 1970
+  },
+  {
+   "league": "NFL",
+   "team": "San Francisco 49ers",
+   "venue": "Q1033076",
+   "start": 1971,
+   "end": 2013
+  },
+  {
+   "league": "NFL",
+   "team": "Tampa Bay Buccaneers",
+   "venue": "Q2095984",
+   "start": 1976,
+   "end": 1997
+  },
+  {
+   "league": "NFL",
+   "team": "Tennessee Titans",
+   "venue": "Q1025406",
+   "start": 1968,
+   "end": 1996
+  },
+  {
+   "league": "NFL",
+   "team": "Tennessee Titans",
+   "venue": "Q3237803",
+   "start": 1997,
+   "end": 1997
+  },
+  {
+   "league": "NFL",
+   "team": "Tennessee Titans",
+   "venue": "Q3554494",
+   "start": 1998,
+   "end": 1998
+  },
+  {
+   "league": "NBA",
+   "team": "Toronto Raptors",
+   "venue": "Q1814534",
+   "start": 1997,
+   "end": 1999
+  },
+  {
+   "league": "NBA",
+   "team": "Toronto Raptors",
+   "venue": "Q940199",
+   "start": 2020,
+   "end": 2021
+  },
+  {
+   "league": "NBA",
+   "team": "Chicago Stags",
+   "venue": "Q2703852",
+   "start": 1946,
+   "end": 1950
+  },
+  {
+   "league": "NBA",
+   "team": "Cleveland Rebels",
+   "venue": "Q5132059",
+   "start": 1946,
+   "end": 1947
+  },
+  {
+   "league": "NBA",
+   "team": "Denver Nuggets (1948–1950)",
+   "venue": "Q5259672",
+   "start": 1948,
+   "end": 1950
+  },
+  {
+   "league": "NBA",
+   "team": "Detroit Falcons",
+   "venue": "Q1201545",
+   "start": 1946,
+   "end": 1947
+  },
+  {
+   "league": "NBA",
+   "team": "Pittsburgh Ironmen",
+   "venue": "Q3041488",
+   "start": 1946,
+   "end": 1947
+  },
+  {
+   "league": "NBA",
+   "team": "Providence Steamrollers",
+   "venue": "Q7320897",
+   "start": 1946,
+   "end": 1949
+  },
+  {
+   "league": "NBA",
+   "team": "St. Louis Bombers",
+   "venue": "Q3495282",
+   "start": 1946,
+   "end": 1950
+  },
+  {
+   "league": "NBA",
+   "team": "Toronto Huskies",
+   "venue": "Q1814534",
+   "start": 1946,
+   "end": 1947
+  },
+  {
+   "league": "NBA",
+   "team": "Washington Capitols",
+   "venue": "Q7971729",
+   "start": 1946,
+   "end": 1951
+  },
+  {
+   "league": "NHL",
+   "team": "Carolina Hurricanes",
+   "venue": "Q6783965",
+   "start": 1979,
+   "end": 1980
+  },
+  {
+   "league": "NHL",
+   "team": "Carolina Hurricanes",
+   "venue": "Q1783634",
+   "start": 1980,
+   "end": 1997
+  },
+  {
+   "league": "NHL",
+   "team": "New Jersey Devils",
+   "venue": "Q1489399",
+   "start": 1974,
+   "end": 1976
+  },
+  {
+   "league": "NHL",
+   "team": "New Jersey Devils",
+   "venue": "Q2081796",
+   "start": 1976,
+   "end": 1982
+  },
+  {
+   "league": "NHL",
+   "team": "St. Louis Blues",
+   "venue": "Q3495282",
+   "start": 1967,
+   "end": 1994
+  },
+  {
+   "league": "NHL",
+   "team": "Winnipeg Jets",
+   "venue": "Q1123297",
+   "start": 1999,
+   "end": 2011
+  },
+  {
+   "league": "NHL",
+   "team": "Arizona Coyotes",
+   "venue": "Q1165024",
+   "start": 1979,
+   "end": 1996
+  },
+  {
+   "league": "NHL",
+   "team": "Calgary Flames",
+   "venue": "Q1970067",
+   "start": 1972,
+   "end": 1980
+  },
+  {
+   "league": "NHL",
+   "team": "Cleveland Barons",
+   "venue": "Q1139021",
+   "start": 1967,
+   "end": 1976
+  },
+  {
+   "league": "NHL",
+   "team": "Cleveland Barons",
+   "venue": "Q2982682",
+   "start": 1976,
+   "end": 1978
+  },
+  {
+   "league": "NHL",
+   "team": "Hamilton Tigers",
+   "venue": "Q7269749",
+   "start": 1919,
+   "end": 1920
+  },
+  {
+   "league": "NHL",
+   "team": "Hamilton Tigers",
+   "venue": "Q4865692",
+   "start": 1920,
+   "end": 1925
+  },
+  {
+   "league": "NHL",
+   "team": "Philadelphia Quakers",
+   "venue": "Q3041488",
+   "start": 1925,
+   "end": 1930
+  },
+  {
+   "league": "NHL",
+   "team": "Philadelphia Quakers",
+   "venue": "Q3378842",
+   "start": 1930,
+   "end": 1931
+  },
+  {
+   "league": "NHL",
+   "team": "St. Louis Eagles",
+   "venue": "Q7714219",
+   "start": 1917,
+   "end": 1923
+  },
+  {
+   "league": "NHL",
+   "team": "St. Louis Eagles",
+   "venue": "Q7109141",
+   "start": 1923,
+   "end": 1934
+  },
+  {
+   "league": "NHL",
+   "team": "St. Louis Eagles",
+   "venue": "Q3495282",
+   "start": 1934,
+   "end": 1935
+  },
+  {
+   "league": "NHL",
+   "team": "Colorado Avalanche",
+   "venue": "Q600226",
+   "start": 1979,
+   "end": 1995
+  },
+  {
+   "league": "NHL",
+   "team": "Dallas Stars",
+   "venue": "Q3307175",
+   "start": 1967,
+   "end": 1993
+  },
+  {
+   "league": "MLS",
+   "team": "FC Dallas",
+   "venue": "Q1136764",
+   "start": 1996,
+   "end": 2005
+  },
+  {
+   "league": "MLS",
+   "team": "FC Dallas",
+   "venue": "Q2170686",
+   "start": 2003,
+   "end": 2003
+  },
+  {
+   "league": "MLS",
+   "team": "New England Revolution",
+   "venue": "Q339850",
+   "start": 1996,
+   "end": 2001
+  },
+  {
+   "league": "MLS",
+   "team": "Colorado Rapids",
+   "venue": "Q1934586",
+   "start": 1996,
+   "end": 2001
+  },
+  {
+   "league": "MLS",
+   "team": "Colorado Rapids",
+   "venue": "Q1046135",
+   "start": 2002,
+   "end": 2006
+  },
+  {
+   "league": "MLS",
+   "team": "Real Salt Lake",
+   "venue": "Q922761",
+   "start": 2005,
+   "end": 2008
+  },
+  {
+   "league": "MLS",
+   "team": "Houston Dynamo FC",
+   "venue": "Q1632955",
+   "start": 2006,
+   "end": 2011
+  },
+  {
+   "league": "MLS",
+   "team": "LA Galaxy",
+   "venue": "Q582280",
+   "start": 1996,
+   "end": 2002
+  },
+  {
+   "league": "MLS",
+   "team": "San Jose Earthquakes",
+   "venue": "Q2165358",
+   "start": 1996,
+   "end": 2005
+  },
+  {
+   "league": "MLS",
+   "team": "Tampa Bay Mutiny",
+   "venue": "Q2095984",
+   "start": 1996,
+   "end": 1998
+  },
+  {
+   "league": "MLS",
+   "team": "Tampa Bay Mutiny",
+   "venue": "Q1141343",
+   "start": 1999,
+   "end": 2001
+  },
+  {
+   "league": "MLS",
+   "team": "Miami Fusion",
+   "venue": "Q1867553",
+   "start": 1998,
+   "end": 2001
+  },
+  {
+   "league": "MLS",
+   "team": "Chivas USA",
+   "venue": "Q200684",
+   "start": 2005,
+   "end": 2014
+  },
+  {
+   "league": "MLS",
+   "team": "Orlando City SC",
+   "venue": "Q199359",
+   "start": 2015,
+   "end": 2016
+  },
+  {
+   "league": "WNBA",
+   "team": "Las Vegas Aces",
+   "venue": "Q82294",
+   "start": 1997,
+   "end": 2002
+  },
+  {
+   "league": "WNBA",
+   "team": "Las Vegas Aces",
+   "venue": "Q298573",
+   "start": 2003,
+   "end": 2017
+  },
+  {
+   "league": "WNBA",
+   "team": "Dallas Wings",
+   "venue": "Q1327633",
+   "start": 1998,
+   "end": 2009
+  },
+  {
+   "league": "WNBA",
+   "team": "Dallas Wings",
+   "venue": "Q2877349",
+   "start": 2010,
+   "end": 2015
+  },
+  {
+   "league": "WNBA",
+   "team": "Connecticut Sun",
+   "venue": "Q481794",
+   "start": 1999,
+   "end": 2002
+  },
+  {
+   "league": "WNBA",
+   "team": "Sacramento Monarchs",
+   "venue": "Q93831",
+   "start": 1997,
+   "end": 2009
+  },
+  {
+   "league": "WNBA",
+   "team": "Charlotte Sting",
+   "venue": "Q632138",
+   "start": 1997,
+   "end": 2005
+  },
+  {
+   "league": "WNBA",
+   "team": "Miami Sol",
+   "venue": "Q420129",
+   "start": 2000,
+   "end": 2002
+  },
+  {
+   "league": "WNBA",
+   "team": "Cleveland Rockers",
+   "venue": "Q387157",
+   "start": 1997,
+   "end": 2003
+  },
+  {
+   "league": "NWSL",
+   "team": "Western New York Flash",
+   "venue": "Q1765909",
+   "start": 2013,
+   "end": 2016
+  },
+  {
+   "league": "MLS",
+   "team": "Real Salt Lake",
+   "venue": "Q1514798",
+   "start": 2008,
+   "end": null
+  },
+  {
+   "league": "NWSL",
+   "team": "Utah Royals FC",
+   "venue": "Q1514798",
+   "start": 2024,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Carolina Panthers",
+   "venue": "Q806673",
+   "start": 1996,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Charlotte FC",
+   "venue": "Q806673",
+   "start": 2022,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Toronto FC",
+   "venue": "Q796351",
+   "start": 2007,
+   "end": null
+  },
+  {
+   "league": "NWSL",
+   "team": "Angel City FC",
+   "venue": "Q22096111",
+   "start": 2022,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Los Angeles FC",
+   "venue": "Q22096111",
+   "start": 2018,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "Nashville Predators",
+   "venue": "Q302869",
+   "start": 1998,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "Winnipeg Jets",
+   "venue": "Q656928",
+   "start": 2011,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Golden State Valkyries",
+   "venue": "Q15262098",
+   "start": 2025,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Seattle Storm",
+   "venue": "Q977529",
+   "start": 2000,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "Seattle Kraken",
+   "venue": "Q977529",
+   "start": 2021,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Toronto Tempo",
+   "venue": "Q541481",
+   "start": 2026,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Los Angeles Sparks",
+   "venue": "Q186080",
+   "start": 2001,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "Utah Mammoth",
+   "venue": "Q82294",
+   "start": 2024,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Colorado Rapids",
+   "venue": "Q1210268",
+   "start": 2007,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "LA Galaxy",
+   "venue": "Q200684",
+   "start": 2003,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Denver Broncos",
+   "venue": "Q1046135",
+   "start": 2001,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "St. Louis Blues",
+   "venue": "Q1067700",
+   "start": 1994,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Jacksonville Jaguars",
+   "venue": "Q635117",
+   "start": 1995,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "New England Patriots",
+   "venue": "Q373355",
+   "start": 2002,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "Minnesota Wild",
+   "venue": "Q1421388",
+   "start": 2000,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Miami Dolphins",
+   "venue": "Q864339",
+   "start": 1987,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "Anaheim Ducks",
+   "venue": "Q774138",
+   "start": 1993,
+   "end": null
+  },
+  {
+   "league": "NWSL",
+   "team": "Orlando Pride",
+   "venue": "Q16846942",
+   "start": 2017,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "San Francisco 49ers",
+   "venue": "Q7419343",
+   "start": 2014,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Philadelphia Eagles",
+   "venue": "Q1052370",
+   "start": 2003,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Seattle Sounders FC",
+   "venue": "Q612736",
+   "start": 2009,
+   "end": null
+  },
+  {
+   "league": "NWSL",
+   "team": "Racing Louisville FC",
+   "venue": "Q73513074",
+   "start": 2021,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "New York Jets",
+   "venue": "Q10862290",
+   "start": 2010,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "New York Giants",
+   "venue": "Q10862290",
+   "start": 2010,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Las Vegas Aces",
+   "venue": "Q1888848",
+   "start": 2018,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Connecticut Sun",
+   "venue": "Q2056942",
+   "start": 2003,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Phoenix Mercury",
+   "venue": "Q1538690",
+   "start": 1997,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "Columbus Blue Jackets",
+   "venue": "Q166503",
+   "start": 2000,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Tennessee Titans",
+   "venue": "Q1142992",
+   "start": 1999,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Cincinnati Bengals",
+   "venue": "Q1632294",
+   "start": 2000,
+   "end": null
+  },
+  {
+   "league": "NWSL",
+   "team": "Portland Thorns FC",
+   "venue": "Q262291",
+   "start": 2013,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Portland Timbers",
+   "venue": "Q262291",
+   "start": 2011,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Austin FC",
+   "venue": "Q56278477",
+   "start": 2021,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Tampa Bay Buccaneers",
+   "venue": "Q1141343",
+   "start": 1998,
+   "end": null
+  },
+  {
+   "league": "NFL",
+   "team": "Houston Texans",
+   "venue": "Q1058864",
+   "start": 2002,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "CF Montréal",
+   "venue": "Q2093647",
+   "start": 2012,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Houston Dynamo FC",
+   "venue": "Q176460",
+   "start": 2012,
+   "end": null
+  },
+  {
+   "league": "NWSL",
+   "team": "Houston Dash",
+   "venue": "Q176460",
+   "start": 2014,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "Philadelphia Union",
+   "venue": "Q1637843",
+   "start": 2010,
+   "end": null
+  },
+  {
+   "league": "NHL",
+   "team": "Vegas Golden Knights",
+   "venue": "Q3338973",
+   "start": 2017,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Minnesota Lynx",
+   "venue": "Q282675",
+   "start": 1999,
+   "end": null
+  },
+  {
+   "league": "MLS",
+   "team": "FC Dallas",
+   "venue": "Q1140457",
+   "start": 2005,
+   "end": null
+  },
+  {
+   "league": "WNBA",
+   "team": "Portland Fire",
+   "venue": "Q1347442",
+   "start": 2000,
+   "end": 2002
+  },
+  {
+   "league": "WNBA",
+   "team": "Portland Fire",
+   "venue": "Q1347442",
+   "start": 2026,
+   "end": null
+  },
+  {
+   "league": "MLB",
+   "team": "Milwaukee Brewers",
+   "venue": "Q3314569",
+   "start": 1970,
+   "end": 2000
+  },
+  {
+   "league": "NFL",
+   "team": "New England Patriots",
+   "venue": "Q49136",
+   "start": 1963,
+   "end": 1968
+  }
+ ]
+}

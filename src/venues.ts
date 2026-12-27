@@ -1,18 +1,11 @@
 export const LEAGUES = ['NFL', 'MLB', 'NBA', 'NHL', 'MLS', 'WNBA', 'NWSL'] as const
 export type League = (typeof LEAGUES)[number]
 
-export const LEAGUE_COLORS: Record<League, string> = {
-  NFL: '#2563c9',
-  MLB: '#d0312d',
-  NBA: '#f08519',
-  NHL: '#3fb6d3',
-  MLS: '#7a3fc0',
-  WNBA: '#e667a8',
-  NWSL: '#e3bd12',
-}
-
 export interface Tenant {
+  /** The franchise as it is known now. */
   team: string
+  /** What it was called when it left, if that differs. */
+  name?: string
   league: string
   start: number | null
   end: number | null
@@ -24,6 +17,8 @@ export interface Venue {
   name: string
   city: string
   region: string
+  /** The metro area, so a move from the city to a suburb isn't drawn as a relocation. */
+  metro: string
   country: string
   capacity: number | null
   opened: number | null
@@ -48,7 +43,12 @@ export interface Filters {
   status: Status
   leagues: ReadonlySet<League>
   query: string
+  /** Opening years, or null for no limit on that side. */
+  from: number | null
+  to: number | null
 }
+
+export const NO_FILTERS: Filters = { status: 'current', leagues: new Set(), query: '', from: null, to: null }
 
 export async function loadVenues(): Promise<Venue[]> {
   const res = await fetch(`${import.meta.env.BASE_URL}stadiums.geojson`)
@@ -67,6 +67,12 @@ export const placeOf = (v: Venue) =>
 export const inStatus = (v: Venue, status: Status) =>
   status === 'all' || (status === 'current') === v.current
 
+/** A venue with no known opening year only shows while the years are unlimited. */
+export function openedIn(v: Venue, { from, to }: Pick<Filters, 'from' | 'to'>) {
+  if (from === null && to === null) return true
+  return v.opened !== null && v.opened >= (from ?? -Infinity) && v.opened <= (to ?? Infinity)
+}
+
 const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 
 const searchText = new WeakMap<Venue, string>()
@@ -74,20 +80,28 @@ function textOf(v: Venue) {
   let text = searchText.get(v)
   if (!text) {
     text = fold(
-      [v.name, v.city, v.region, ...v.tenants.map((t) => t.team), ...v.formerNames.map((n) => n.name)].join(' '),
+      [v.name, v.city, v.region, ...v.tenants.flatMap((t) => [t.team, t.name ?? '']), ...v.formerNames.map((n) => n.name)].join(' '),
     )
     searchText.set(v, text)
   }
   return text
 }
 
-export function filterVenues(venues: Venue[], { status, leagues, query }: Filters) {
-  const words = fold(query).split(/\s+/).filter(Boolean)
+const wordsOf = (query: string) => fold(query).split(/\s+/).filter(Boolean)
+
+/** True when every word typed appears somewhere in the text. */
+export const matches = (text: string, query: string) => {
+  const folded = fold(text)
+  return wordsOf(query).every((w) => folded.includes(w))
+}
+
+export function filterVenues(venues: Venue[], { status, leagues, query, from, to }: Filters) {
+  const words = wordsOf(query)
   return venues.filter((v) => {
     if (!inStatus(v, status)) return false
     const has = status === 'current' ? v.currentLeagues : v.leagues
     if (leagues.size && !has.some((l) => leagues.has(l))) return false
-    return words.every((w) => textOf(v).includes(w))
+    return openedIn(v, { from, to }) && words.every((w) => textOf(v).includes(w))
   })
 }
 

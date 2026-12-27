@@ -204,9 +204,30 @@ function wikidataTenancies(rows) {
   return out
 }
 
+// The same stay can arrive twice, once under each name a franchise used.
+function mergeOverlaps(tenancies) {
+  const out = []
+  for (const t of tenancies) {
+    const twin = out.find((o) => o.team === t.team && o.league === t.league && o.venue === t.venue &&
+      (o.start ?? 0) <= (t.end ?? 9999) && (t.start ?? 0) <= (o.end ?? 9999))
+    if (!twin) {
+      out.push({ ...t })
+      continue
+    }
+    twin.start = Math.min(twin.start ?? t.start ?? 9999, t.start ?? twin.start ?? 9999)
+    if (twin.start === 9999) twin.start = null
+    twin.end = twin.end === null || t.end === null ? null : Math.max(twin.end, t.end)
+  }
+  return out
+}
+
+/** What a franchise was called when it left a venue. Each entry is [name, last year used]. */
+const nameAt = (eras, end) => (end === null ? undefined : eras?.find(([, last]) => end <= last)?.[0])
+
 export async function build() {
   const overrides = await readJson(file('data', 'overrides.json'))
   const hand = await readJson(file('data', 'data.geojson'))
+  const history = await readJson(file('data', 'team-history.json'))
 
   const tenancyRows = await cached('tenancies', () => sparql(tenancyQuery))
   let tenancies = wikidataTenancies(tenancyRows)
@@ -215,6 +236,7 @@ export async function build() {
     ...tenancies.map((t) => t.venue),
     ...Object.keys(overrides.venues),
     ...overrides.tenancies.map((t) => t.venue),
+    ...history.stays.map((t) => t.venue),
   ])].sort()
   const venueRows = await cached('venues', () => sparql(venueQuery(ids)))
   const regionRows = await cached('regions', () => sparql(regionQuery(ids)))
@@ -252,11 +274,21 @@ export async function build() {
   for (const { venue, team, league, start, end } of overrides.tenancies)
     tenancies.push({ venue, team, league, start: start ?? null, end: end ?? null })
 
+  // Fold separately listed eras into one franchise, then add the stays Wikidata lacks.
+  tenancies = tenancies.map((t) => ({ ...t, team: history.sameTeam[t.league]?.[t.team] ?? t.team }))
+  tenancies = tenancies.filter((t) =>
+    !history.stays.some((s) => s.team === t.team && s.league === t.league && s.venue === t.venue))
+  tenancies.push(...history.stays)
+  tenancies = mergeOverlaps(tenancies)
+
   const drafts = []
   for (const [id, v] of venues) {
     const first = (k) => [...(v[k] ?? [])][0]
     const tenants = tenancies.filter((t) => t.venue === id)
-      .map(({ team, league, start, end }) => ({ team, league, start, end }))
+      .map(({ team, league, start, end }) => {
+        const name = nameAt(history.names[league]?.[team], end)
+        return { team, ...(name && name !== team && { name }), league, start, end }
+      })
       .sort((a, b) => (b.end ?? 9999) - (a.end ?? 9999) || (a.start ?? 0) - (b.start ?? 0))
     if (!tenants.some((t) => MAJOR.has(t.league))) continue
 
@@ -283,6 +315,7 @@ export async function build() {
       ...(overrides.cities[id] && { city: overrides.cities[id] }),
       ...fix,
     }
+    venue.metro = overrides.metros[`${venue.city}, ${venue.region}`] ?? venue.city
     if (!venue.coordinates) {
       warnings.push(`dropped ${venue.name} (${id}): no coordinates`)
       continue
