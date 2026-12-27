@@ -1,0 +1,665 @@
+{
+  "cities": {
+    "Q27768421": "Paradise",
+    "Q1336027": "Rosemont",
+    "Q4850213": "San Diego",
+    "Q4852825": "Baltimore",
+    "Q5132059": "Cleveland",
+    "Q2982682": "Richfield",
+    "Q5160829": "Boston",
+    "Q14688354": "Indianapolis",
+    "Q5259672": "Denver",
+    "Q20807417": "Kansas City",
+    "Q5337822": "Rochester",
+    "Q641212": "Memphis",
+    "Q298573": "San Antonio",
+    "Q1056422": "Boston",
+    "Q16846942": "Orlando",
+    "Q54958436": "Inglewood",
+    "Q6686804": "Piscataway",
+    "Q3012439": "Dallas",
+    "Q431094": "Kansas City",
+    "Q14706822": "Commack",
+    "Q6694553": "New Orleans",
+    "Q5302957": "Boyds",
+    "Q919959": "Boston",
+    "Q6801072": "Waterloo",
+    "Q538218": "East Rutherford",
+    "Q1888848": "Paradise",
+    "Q2056942": "Uncasville",
+    "Q849938": "Montreal",
+    "Q6936134": "New Orleans",
+    "Q1048921": "Uniondale",
+    "Q583085": "Landover",
+    "Q3378842": "Philadelphia",
+    "Q1058864": "Houston",
+    "Q7492276": "Sheboygan",
+    "Q6646308": "Boston",
+    "Q1123297": "Atlanta",
+    "Q999392": "Santa Clara",
+    "Q3338973": "Paradise",
+    "Q1327633": "Auburn Hills",
+    "Q686525": "Paradise",
+    "Q1140457": "Frisco",
+    "Q639975": "Chicago",
+    "Q2540855": "Cary",
+    "Q7987239": "White Plains",
+    "Q14688239": "Moline",
+    "Q8024565": "Windsor",
+    "Q7038812": "Piscataway",
+    "Q463345": "Dallas",
+    "Q1136764": "Dallas",
+    "Q406972": "Toronto",
+    "Q1327290": "Ottawa",
+    "Q367272": "Montreal",
+    "Q2093647": "Montreal",
+    "Q600226": "Quebec City",
+    "Q1963954": "Pittsburgh",
+    "Q5421611": "Pittsburgh",
+    "Q1056326": "Queens",
+    "Q1072882": "Queens",
+    "Q753529": "The Bronx",
+    "Q868482": "Detroit",
+    "Q3101733": "Tampa",
+    "Q16251517": "Orchard Park",
+    "Q517545": "Washington, D.C."
+  },
+  "venues": {
+    "Q253546": {
+      "set": {
+        "coordinates": [
+          -90.193056,
+          38.6225
+        ]
+      },
+      "why": "Hand record had [0, 0]"
+    },
+    "Q19520501": {
+      "set": {
+        "opened": 2020
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q1888848": {
+      "set": {
+        "opened": 1999
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q16991688": {
+      "set": {
+        "opened": 2017,
+        "city": "Chicago",
+        "region": "Illinois"
+      },
+      "why": "Wikidata has no opening date; Wikidata has no usable city"
+    },
+    "Q1017286": {
+      "set": {
+        "opened": 1966
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q7579980": {
+      "set": {
+        "opened": 1902
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q549437": {
+      "set": {
+        "opened": 1960
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q1857422": {
+      "set": {
+        "opened": 1988
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q1570942": {
+      "set": {
+        "opened": 1983
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q4850213": {
+      "set": {
+        "opened": 1914
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q5160829": {
+      "set": {
+        "opened": 1890
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q14688354": {
+      "set": {
+        "opened": 1939
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q1438829": {
+      "set": {
+        "opened": 1968
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q14688239": {
+      "set": {
+        "opened": 1928
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q5337822": {
+      "set": {
+        "opened": 1892
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q2781236": {
+      "set": {
+        "opened": 1906
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q599978": {
+      "set": {
+        "opened": 1909
+      },
+      "why": "Wikidata has no opening date"
+    },
+    "Q17018920": {
+      "set": {
+        "opened": 2026,
+        "capacity": 26700,
+        "coordinates": [
+          -80.259,
+          25.7931
+        ]
+      },
+      "why": "New in 2026"
+    },
+    "Q16251517": {
+      "set": {
+        "opened": 2026,
+        "capacity": 63000
+      },
+      "why": "New in 2026"
+    },
+    "Q120069200": {
+      "set": {
+        "opened": 2024,
+        "capacity": 11500
+      },
+      "why": "New in 2024"
+    },
+    "Q54958436": {
+      "set": {
+        "opened": 2024,
+        "capacity": 18300,
+        "region": "California"
+      },
+      "why": "New in 2024"
+    },
+    "Q912770": {
+      "set": {
+        "coordinates": [
+          -75.1665,
+          39.906
+        ]
+      },
+      "why": "Hand record's point was about 1 km east of the park"
+    },
+    "Q76318": {
+      "set": {
+        "roof": "retractable"
+      },
+      "why": "Hand record said dome"
+    },
+    "Q3101733": {
+      "set": {
+        "surface": "grass"
+      },
+      "why": "Typo in hand record"
+    },
+    "Q756452": {
+      "set": {
+        "opened": 1975
+      },
+      "why": "Wikidata gives the 2006 reopening"
+    },
+    "Q1492102": {
+      "set": {
+        "closed": null
+      },
+      "why": "Rebuilt in 2012, still open"
+    },
+    "Q675214": {
+      "set": {
+        "closed": 2008
+      },
+      "why": "Wikidata gives the 1973 renovation closure"
+    },
+    "Q6646308": {
+      "set": {
+        "name": "South End Grounds",
+        "closed": 1914
+      },
+      "why": "Wikidata item covers only the first of three parks on the site"
+    },
+    "Q14688290": {
+      "set": {
+        "opened": null
+      },
+      "why": "Wikidata date is for the replacement building"
+    },
+    "Q134722468": {
+      "set": {
+        "opened": 1997,
+        "capacity": 12023,
+        "city": "Evanston",
+        "region": "Illinois",
+        "country": "United States"
+      },
+      "why": "New NWSL home in 2026"
+    },
+    "Q141491796": {
+      "set": {
+        "opened": 2026,
+        "capacity": 12000,
+        "city": "Centennial",
+        "region": "Colorado",
+        "country": "United States",
+        "wikipedia": null
+      },
+      "why": "New in 2026"
+    },
+    "Q4855985": {
+      "set": {
+        "city": "Cincinnati",
+        "region": "Ohio"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q4887216": {
+      "set": {
+        "city": "Naperville",
+        "region": "Illinois"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q3656844": {
+      "set": {
+        "city": "Landover",
+        "region": "Maryland"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q47528203": {
+      "set": {
+        "city": "Nashville",
+        "region": "Tennessee",
+        "capacity": 30109
+      },
+      "why": "Wikidata has no usable city; Wikidata has no capacity"
+    },
+    "Q6083131": {
+      "set": {
+        "city": "West Hempstead",
+        "region": "New York"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q7056750": {
+      "set": {
+        "city": "Fort Wayne",
+        "region": "Indiana"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q7597233": {
+      "set": {
+        "city": "Decatur",
+        "region": "Illinois"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q20800625": {
+      "set": {
+        "city": "Kansas City",
+        "region": "Missouri"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q7691702": {
+      "set": {
+        "city": "Teaneck",
+        "region": "New Jersey"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q7603208": {
+      "set": {
+        "city": "Syracuse",
+        "region": "New York"
+      },
+      "why": "Wikidata has no usable city"
+    },
+    "Q48742753": {
+      "set": {
+        "city": "Elmont",
+        "region": "New York",
+        "capacity": 17255
+      },
+      "why": "Wikidata has no usable city; Wikidata has no capacity"
+    },
+    "Q1737017": {
+      "set": {
+        "name": "Kauffman Stadium"
+      },
+      "why": "Typo in hand record"
+    },
+    "Q24284037": {
+      "set": {},
+      "why": "Pulls in Globe Life Field, which Wikidata does not list as the Rangers' home"
+    },
+    "Q18154984": {
+      "set": {
+        "capacity": 20332
+      },
+      "why": "Wikidata has no capacity"
+    },
+    "Q100272042": {
+      "set": {
+        "capacity": 35000
+      },
+      "why": "Wikidata has no capacity"
+    },
+    "Q868482": {
+      "set": {
+        "region": "Michigan"
+      },
+      "why": "Hand record said Michigan, New York"
+    },
+    "Q298585": {
+      "set": {
+        "region": "California"
+      },
+      "why": "Hand record had the state as Giants"
+    },
+    "Q517545": {
+      "set": {
+        "region": "Washington, D.C."
+      },
+      "why": "Match the other Washington venues"
+    },
+    "Q635117": {
+      "set": {
+        "name": "EverBank Stadium"
+      },
+      "why": "Current name"
+    },
+    "Q16846942": {
+      "set": {
+        "name": "Inter.co Stadium"
+      },
+      "why": "Current name"
+    },
+    "Q65240568": {
+      "set": {
+        "name": "Chase Stadium"
+      },
+      "why": "Name while in use"
+    }
+  },
+  "tenancies": [
+    {
+      "team": "Buffalo Bills",
+      "league": "NFL",
+      "venue": "Q1475645",
+      "start": 1973,
+      "end": 2025,
+      "why": "Moved to the new Highmark Stadium in 2026"
+    },
+    {
+      "team": "Buffalo Bills",
+      "league": "NFL",
+      "venue": "Q16251517",
+      "start": 2026,
+      "end": null,
+      "why": "Moved in 2026",
+      "add": true
+    },
+    {
+      "team": "Texas Rangers",
+      "league": "MLB",
+      "venue": "Q1634492",
+      "start": 1994,
+      "end": 2019,
+      "why": "Moved to Globe Life Field in 2020"
+    },
+    {
+      "team": "Pittsburgh Pirates",
+      "league": "MLB",
+      "venue": "Q5421611",
+      "start": 1891,
+      "end": 1909,
+      "why": "Moved to Forbes Field in 1909"
+    },
+    {
+      "team": "Tampa Bay Rays",
+      "league": "MLB",
+      "venue": "Q1810119",
+      "start": 1998,
+      "end": null,
+      "why": "Returned in 2026 after one season at Steinbrenner Field"
+    },
+    {
+      "team": "Tampa Bay Rays",
+      "league": "MLB",
+      "venue": "Q3101733",
+      "start": 2025,
+      "end": 2025,
+      "why": "One season only"
+    },
+    {
+      "team": "New York Mets",
+      "league": "MLB",
+      "venue": "Q1072882",
+      "start": 2009,
+      "end": null,
+      "why": "Hand record said 2019"
+    },
+    {
+      "team": "Arizona Diamondbacks",
+      "league": "MLB",
+      "venue": "Q1068011",
+      "start": 1998,
+      "end": null,
+      "why": "Hand record said 1996, before the park opened"
+    },
+    {
+      "team": "California Surf",
+      "league": "NASL",
+      "venue": "Q531897",
+      "start": 1978,
+      "end": 1981,
+      "why": "Hand record said 1980-1994"
+    },
+    {
+      "team": "Los Angeles Clippers",
+      "league": "NBA",
+      "venue": "Q186080",
+      "start": 1999,
+      "end": 2024,
+      "why": "Moved to Intuit Dome in 2024"
+    },
+    {
+      "team": "Los Angeles Clippers",
+      "league": "NBA",
+      "venue": "Q54958436",
+      "start": 2024,
+      "end": null,
+      "why": "Moved in 2024",
+      "add": true
+    },
+    {
+      "team": "New England Revolution",
+      "league": "MLS",
+      "venue": "Q373355",
+      "start": 2002,
+      "end": null,
+      "why": "Duplicate entry in Wikidata"
+    },
+    {
+      "team": "Inter Miami CF",
+      "league": "MLS",
+      "venue": "Q65240568",
+      "start": 2020,
+      "end": 2025,
+      "why": "Moved to Nu Stadium in 2026"
+    },
+    {
+      "team": "Inter Miami CF",
+      "league": "MLS",
+      "venue": "Q17018920",
+      "start": 2026,
+      "end": null,
+      "why": "Moved in 2026",
+      "add": true
+    },
+    {
+      "team": "San Jose Earthquakes",
+      "league": "MLS",
+      "venue": "Q3046470",
+      "start": 2015,
+      "end": null,
+      "why": "First MLS season there was 2015"
+    },
+    {
+      "team": "San Jose Earthquakes",
+      "league": "MLS",
+      "venue": "Q999392",
+      "start": 2008,
+      "end": 2014,
+      "why": "Moved to PayPal Park in 2015"
+    },
+    {
+      "team": "Dallas Wings",
+      "league": "WNBA",
+      "venue": "Q2982974",
+      "start": 2016,
+      "end": null,
+      "why": "Move to downtown Dallas has not happened yet"
+    },
+    {
+      "team": "Houston Comets",
+      "league": "WNBA",
+      "venue": "Q2435324",
+      "start": 1997,
+      "end": 2003,
+      "why": "Arena closed to sports in 2003"
+    },
+    {
+      "team": "Boston Breakers",
+      "league": "NWSL",
+      "venue": "Q5276713",
+      "start": 2013,
+      "end": 2013,
+      "why": "One NWSL season"
+    },
+    {
+      "team": "Boston Breakers",
+      "league": "NWSL",
+      "venue": "Q1587879",
+      "start": 2014,
+      "end": 2014,
+      "why": "One NWSL season"
+    },
+    {
+      "team": "Kansas City Current",
+      "league": "NWSL",
+      "venue": "Q1787141",
+      "start": 2022,
+      "end": 2023,
+      "why": "Moved to CPKC Stadium in 2024"
+    },
+    {
+      "team": "Kansas City Current",
+      "league": "NWSL",
+      "venue": "Q120069200",
+      "start": 2024,
+      "end": null,
+      "why": "Moved in 2024",
+      "add": true
+    },
+    {
+      "team": "Chicago Stars FC",
+      "league": "NWSL",
+      "venue": "Q999781",
+      "start": 2016,
+      "end": 2025,
+      "why": "Moved to Martin Stadium in 2026"
+    },
+    {
+      "team": "Chicago Stars FC",
+      "league": "NWSL",
+      "venue": "Q134722468",
+      "start": 2026,
+      "end": null,
+      "why": "Moved in 2026",
+      "add": true
+    },
+    {
+      "team": "Denver Summit FC",
+      "league": "NWSL",
+      "venue": "Q141491796",
+      "start": 2026,
+      "end": null,
+      "why": "First season"
+    },
+    {
+      "team": "Boston Legacy FC",
+      "league": "NWSL",
+      "venue": "Q373355",
+      "start": 2026,
+      "end": null,
+      "why": "Main home while White Stadium is rebuilt",
+      "add": true
+    }
+  ],
+  "ignore": [
+    {
+      "team": "Boston Legacy FC",
+      "venue": "Q18749284",
+      "why": "White Stadium is still being rebuilt"
+    },
+    {
+      "team": "Dallas Wings",
+      "venue": "Q3012439",
+      "why": "Planned move, not current"
+    },
+    {
+      "team": "Cleveland Sirens",
+      "why": "Expansion team, starts in 2028"
+    },
+    {
+      "team": "Atlanta City FC",
+      "why": "Expansion team, has not started play"
+    },
+    {
+      "team": "FC Kansas City",
+      "venue": "Q1787141",
+      "why": "Never a regular home"
+    },
+    {
+      "team": "Quebec Bulldogs",
+      "venue": "Q3413952",
+      "why": "Rink closed before the club's only NHL season"
+    }
+  ]
+}

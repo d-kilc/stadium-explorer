@@ -1,0 +1,4066 @@
+[
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q131364",
+  "venue": "http://www.wikidata.org/entity/Q186125",
+  "start": "1968-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Knicks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q15262098",
+  "start": "2019-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q132893",
+  "venue": "http://www.wikidata.org/entity/Q1859962",
+  "start": "1980-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Dallas Mavericks",
+  "end": "2001-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q1139021",
+  "start": "1971-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "2019-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159729",
+  "venue": "http://www.wikidata.org/entity/Q1145169",
+  "start": "1973-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Antonio Spurs",
+  "end": "1993-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q1970067",
+  "start": "1972-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks",
+  "end": "1997-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q131371",
+  "venue": "http://www.wikidata.org/entity/Q432105",
+  "start": "1995-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Celtics"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q3024991",
+  "start": "1955-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks",
+  "end": "1968-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q131364",
+  "venue": "http://www.wikidata.org/entity/Q6728098",
+  "start": "1946-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Knicks",
+  "end": "1968-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q161345",
+  "venue": "http://www.wikidata.org/entity/Q1166157",
+  "start": "2003-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Rockets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159729",
+  "venue": "http://www.wikidata.org/entity/Q5123035",
+  "start": "1970-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Antonio Spurs",
+  "end": "1971-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q131371",
+  "venue": "http://www.wikidata.org/entity/Q1783634",
+  "start": "1975-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Celtics",
+  "end": "1995-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q3378843",
+  "start": "1952-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "1962-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q161337",
+  "venue": "http://www.wikidata.org/entity/Q481795",
+  "start": "2010-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Orlando Magic"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q3495282",
+  "start": "1955-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks",
+  "end": "1968-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q604015",
+  "start": "1962-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "1964-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q161345",
+  "venue": "http://www.wikidata.org/entity/Q2435324",
+  "start": "1975-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Rockets",
+  "end": "2003-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q1123297",
+  "start": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q131371",
+  "venue": "http://www.wikidata.org/entity/Q919959",
+  "start": "1946-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Celtics",
+  "end": "1947-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q131371",
+  "venue": "http://www.wikidata.org/entity/Q894567",
+  "start": "1946-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Celtics",
+  "end": "1995-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q781955",
+  "start": "1962-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "1965-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q604015",
+  "start": "1966-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "1971-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q131364",
+  "venue": "http://www.wikidata.org/entity/Q2781236",
+  "start": "1946-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Knicks",
+  "end": "1960-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q131206",
+  "venue": "http://www.wikidata.org/entity/Q2927640",
+  "start": "1970-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Buffalo Sabres",
+  "end": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159729",
+  "venue": "http://www.wikidata.org/entity/Q1438829",
+  "start": "1970-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Antonio Spurs",
+  "end": "1971-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q138089",
+  "venue": "http://www.wikidata.org/entity/Q818735",
+  "start": "1996-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia 76ers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159729",
+  "venue": "http://www.wikidata.org/entity/Q3012439",
+  "start": "1967-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Antonio Spurs",
+  "end": "1973-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q138089",
+  "venue": "http://www.wikidata.org/entity/Q3566224",
+  "start": "1951-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia 76ers",
+  "end": "1963-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q131206",
+  "venue": "http://www.wikidata.org/entity/Q1110789",
+  "start": "1996-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Buffalo Sabres"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q261863",
+  "start": "1996-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "1997-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159729",
+  "venue": "http://www.wikidata.org/entity/Q298573",
+  "start": "2002-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Antonio Spurs"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q128109",
+  "venue": "http://www.wikidata.org/entity/Q639975",
+  "start": "1994-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Bulls"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q161337",
+  "venue": "http://www.wikidata.org/entity/Q481794",
+  "start": "1989-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Orlando Magic",
+  "end": "2010-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q128109",
+  "venue": "http://www.wikidata.org/entity/Q1666325",
+  "start": "1966-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Bulls",
+  "end": "1967-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q3378842",
+  "start": "1946-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "1962-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q138089",
+  "venue": "http://www.wikidata.org/entity/Q2085822",
+  "start": "1967-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia 76ers",
+  "end": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q138089",
+  "venue": "http://www.wikidata.org/entity/Q3378842",
+  "start": "1963-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia 76ers",
+  "end": "1967-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q138089",
+  "venue": "http://www.wikidata.org/entity/Q3378843",
+  "start": "1963-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia 76ers",
+  "end": "1967-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q132880",
+  "venue": "http://www.wikidata.org/entity/Q406972",
+  "start": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Toronto Raptors"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q1058931",
+  "start": "1997-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks",
+  "end": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q132893",
+  "venue": "http://www.wikidata.org/entity/Q463345",
+  "start": "2001-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Dallas Mavericks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q128109",
+  "venue": "http://www.wikidata.org/entity/Q2703852",
+  "start": "1967-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Bulls",
+  "end": "1994-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q1142808",
+  "start": "1951-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks",
+  "end": "1955-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q1492102",
+  "start": "1997-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks",
+  "end": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q161345",
+  "venue": "http://www.wikidata.org/entity/Q3106621",
+  "start": "1967-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Rockets",
+  "end": "1971-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159729",
+  "venue": "http://www.wikidata.org/entity/Q9035055",
+  "start": "1967-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Antonio Spurs",
+  "end": "1973-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q4909197",
+  "start": "1964-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "1967-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q157376",
+  "venue": "http://www.wikidata.org/entity/Q4909197",
+  "start": "1968-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Warriors",
+  "end": "1971-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q1492102",
+  "start": "1968-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks",
+  "end": "1972-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q132880",
+  "venue": "http://www.wikidata.org/entity/Q76318",
+  "start": "1995-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Toronto Raptors",
+  "end": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q138089",
+  "venue": "http://www.wikidata.org/entity/Q7603208",
+  "start": "1949-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia 76ers",
+  "end": "1951-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159729",
+  "venue": "http://www.wikidata.org/entity/Q1618347",
+  "start": "1993-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Antonio Spurs",
+  "end": "2002-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q159893",
+  "venue": "http://www.wikidata.org/entity/Q14688239",
+  "start": "1946-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Hawks",
+  "end": "1951-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q161345",
+  "venue": "http://www.wikidata.org/entity/Q5876764",
+  "start": "1971-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Rockets",
+  "end": "1975-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223527",
+  "venue": "http://www.wikidata.org/entity/Q1100756",
+  "start": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cleveland Browns"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q1114772",
+  "start": "1929-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "1930-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q756433",
+  "start": "2006-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q1415967",
+  "start": "1959-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "1959-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221626",
+  "venue": "http://www.wikidata.org/entity/Q7968482",
+  "start": "1960-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Buffalo Bills",
+  "end": "1972-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q212654",
+  "venue": "http://www.wikidata.org/entity/Q49136",
+  "start": "1933-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Commanders",
+  "end": "1936-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q7579980",
+  "start": "1960-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "1965-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223527",
+  "venue": "http://www.wikidata.org/entity/Q2113078",
+  "start": "1946-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cleveland Browns",
+  "end": "1995-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223243",
+  "venue": "http://www.wikidata.org/entity/Q864339",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Miami Dolphins"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q209636",
+  "venue": "http://www.wikidata.org/entity/Q2370898",
+  "start": "1926-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Blackhawks",
+  "end": "1929-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q212654",
+  "venue": "http://www.wikidata.org/entity/Q153312",
+  "start": "1961-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Commanders",
+  "end": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q213417",
+  "venue": "http://www.wikidata.org/entity/Q5764114",
+  "start": "1903-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Yankees",
+  "end": "1912-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221150",
+  "venue": "http://www.wikidata.org/entity/Q3512039",
+  "start": "2014-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Vikings",
+  "end": "2015-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q213417",
+  "venue": "http://www.wikidata.org/entity/Q753529",
+  "start": "2009-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Yankees"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q219602",
+  "venue": "http://www.wikidata.org/entity/Q10862290",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Jets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q208652",
+  "venue": "http://www.wikidata.org/entity/Q1859962",
+  "start": "1993-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Dallas Stars",
+  "end": "2001-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q219714",
+  "venue": "http://www.wikidata.org/entity/Q1052370",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia Eagles"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q1052807",
+  "start": "1931-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "1958-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q208652",
+  "venue": "http://www.wikidata.org/entity/Q463345",
+  "start": "2001-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Dallas Stars"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q213959",
+  "venue": "http://www.wikidata.org/entity/Q1056422",
+  "start": "1901-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Red Sox",
+  "end": "1911-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223507",
+  "venue": "http://www.wikidata.org/entity/Q1046135",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Denver Broncos"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223511",
+  "venue": "http://www.wikidata.org/entity/Q1632294",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cincinnati Bengals"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223514",
+  "venue": "http://www.wikidata.org/entity/Q1058864",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Texans"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q1017286",
+  "start": "1966-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "1987-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221150",
+  "venue": "http://www.wikidata.org/entity/Q1072186",
+  "start": "1982-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Vikings",
+  "end": "2013-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q213417",
+  "venue": "http://www.wikidata.org/entity/Q675214",
+  "start": "1923-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Yankees",
+  "end": "2008-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221878",
+  "venue": "http://www.wikidata.org/entity/Q612736",
+  "start": "2002-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Seahawks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221150",
+  "venue": "http://www.wikidata.org/entity/Q7929512",
+  "start": "2016-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Vikings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q212654",
+  "venue": "http://www.wikidata.org/entity/Q11335096",
+  "start": "1932-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Commanders",
+  "end": "1932-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221878",
+  "venue": "http://www.wikidata.org/entity/Q990430",
+  "start": "1976-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Seahawks",
+  "end": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q213417",
+  "venue": "http://www.wikidata.org/entity/Q1056326",
+  "start": "1974-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Yankees",
+  "end": "1975-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q209636",
+  "venue": "http://www.wikidata.org/entity/Q2703852",
+  "start": "1929-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Blackhawks",
+  "end": "1994-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q238593",
+  "venue": "http://www.wikidata.org/entity/Q153312",
+  "start": "1996-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "D.C. United",
+  "end": "2017-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223522",
+  "venue": "http://www.wikidata.org/entity/Q6936283",
+  "start": "1963-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Kansas City Chiefs",
+  "end": "1971-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q1114772",
+  "start": "1939-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "1958-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221150",
+  "venue": "http://www.wikidata.org/entity/Q1415967",
+  "start": "1961-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Vikings",
+  "end": "1981-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q213837",
+  "venue": "http://www.wikidata.org/entity/Q860790",
+  "start": "1957-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Green Bay Packers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q1114772",
+  "start": "1922-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "1925-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q246782",
+  "venue": "http://www.wikidata.org/entity/Q1052807",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Cubs"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q213959",
+  "venue": "http://www.wikidata.org/entity/Q49136",
+  "start": "1912-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Red Sox"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q209636",
+  "venue": "http://www.wikidata.org/entity/Q639975",
+  "start": "1994-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Blackhawks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q238593",
+  "venue": "http://www.wikidata.org/entity/Q5203387",
+  "start": "2018-07-09T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "D.C. United"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q212654",
+  "venue": "http://www.wikidata.org/entity/Q5608924",
+  "start": "1937-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Commanders",
+  "end": "1960-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223522",
+  "venue": "http://www.wikidata.org/entity/Q544553",
+  "start": "1972-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Kansas City Chiefs"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221626",
+  "venue": "http://www.wikidata.org/entity/Q1475645",
+  "start": "1973-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Buffalo Bills"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q213417",
+  "venue": "http://www.wikidata.org/entity/Q1276360",
+  "start": "1913-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Yankees",
+  "end": "1922-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q212654",
+  "venue": "http://www.wikidata.org/entity/Q583085",
+  "start": "1997-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Commanders"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q1849318",
+  "start": "1988-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "2005-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q223522",
+  "venue": "http://www.wikidata.org/entity/Q1136764",
+  "start": "1960-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Kansas City Chiefs",
+  "end": "1963-05-21T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q221878",
+  "venue": "http://www.wikidata.org/entity/Q1136463",
+  "start": "2000-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Seahawks",
+  "end": "2001-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q224164",
+  "venue": "http://www.wikidata.org/entity/Q1132413",
+  "start": "1959-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Cardinals",
+  "end": "1959-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169661",
+  "venue": "http://www.wikidata.org/entity/Q1104711",
+  "start": "1961-01-01T00:00:00Z",
+  "end": "1978-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Pistons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q165529",
+  "venue": "http://www.wikidata.org/entity/Q641212",
+  "start": "2004-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Memphis Grizzlies"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170329",
+  "venue": "http://www.wikidata.org/entity/Q3294309",
+  "start": "1974-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indiana Pacers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169661",
+  "venue": "http://www.wikidata.org/entity/Q1144284",
+  "start": "1952-01-01T00:00:00Z",
+  "end": "1957-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Pistons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170558",
+  "venue": "http://www.wikidata.org/entity/Q282675",
+  "start": "1990-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Timberwolves"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q5337822",
+  "start": "1945-01-01T00:00:00Z",
+  "end": "1955-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q165529",
+  "venue": "http://www.wikidata.org/entity/Q2226897",
+  "start": "2001-01-01T00:00:00Z",
+  "end": "2004-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Memphis Grizzlies"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q180950",
+  "venue": "http://www.wikidata.org/entity/Q977529",
+  "start": "1985-01-01T00:00:00Z",
+  "end": "1994-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Oklahoma City Thunder"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q188143",
+  "venue": "http://www.wikidata.org/entity/Q849938",
+  "start": "1911-01-01T00:00:00Z",
+  "end": "1918-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Montreal Canadiens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q164177",
+  "venue": "http://www.wikidata.org/entity/Q670890",
+  "start": "1968-01-01T00:00:00Z",
+  "end": "1992-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Phoenix Suns"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170649",
+  "venue": "http://www.wikidata.org/entity/Q17030210",
+  "start": "1979-01-01T00:00:00Z",
+  "end": "1991-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Utah Jazz"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170329",
+  "venue": "http://www.wikidata.org/entity/Q14688354",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "1974-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indiana Pacers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169661",
+  "venue": "http://www.wikidata.org/entity/Q18154984",
+  "start": "2017-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Pistons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q163480",
+  "venue": "http://www.wikidata.org/entity/Q632138",
+  "start": "2004-01-01T00:00:00Z",
+  "end": "2005-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Charlotte Hornets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q7089414",
+  "start": "1972-01-01T00:00:00Z",
+  "end": "1978-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q172339",
+  "venue": "http://www.wikidata.org/entity/Q1515840",
+  "start": "2002-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New Orleans Pelicans"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q180950",
+  "venue": "http://www.wikidata.org/entity/Q665434",
+  "start": "2008-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Oklahoma City Thunder"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169637",
+  "venue": "http://www.wikidata.org/entity/Q737976",
+  "start": "1988-01-01T00:00:00Z",
+  "end": "2018-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Milwaukee Bucks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169637",
+  "venue": "http://www.wikidata.org/entity/Q20372160",
+  "start": "2018-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Milwaukee Bucks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q180950",
+  "venue": "http://www.wikidata.org/entity/Q977529",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "1978-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Oklahoma City Thunder"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169138",
+  "venue": "http://www.wikidata.org/entity/Q420129",
+  "start": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Miami Heat"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q163480",
+  "venue": "http://www.wikidata.org/entity/Q983870",
+  "start": "2005-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Charlotte Hornets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q180950",
+  "venue": "http://www.wikidata.org/entity/Q1570942",
+  "start": "1994-01-01T00:00:00Z",
+  "end": "1995-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Oklahoma City Thunder"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170329",
+  "venue": "http://www.wikidata.org/entity/Q545007",
+  "start": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indiana Pacers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q1092220",
+  "start": "1957-01-01T00:00:00Z",
+  "end": "1972-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q164177",
+  "venue": "http://www.wikidata.org/entity/Q1538690",
+  "start": "1992-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Phoenix Suns"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169661",
+  "venue": "http://www.wikidata.org/entity/Q7056750",
+  "start": "1948-01-01T00:00:00Z",
+  "end": "1952-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Pistons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q188143",
+  "venue": "http://www.wikidata.org/entity/Q522282",
+  "start": "1996-03-16T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Montreal Canadiens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169661",
+  "venue": "http://www.wikidata.org/entity/Q1327633",
+  "start": "1988-01-01T00:00:00Z",
+  "end": "2017-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Pistons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170649",
+  "venue": "http://www.wikidata.org/entity/Q686525",
+  "start": "1983-01-01T00:00:00Z",
+  "end": "1984-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Utah Jazz"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q188143",
+  "venue": "http://www.wikidata.org/entity/Q367272",
+  "start": "1926-01-01T00:00:00Z",
+  "end": "1996-03-11T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Montreal Canadiens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q167253",
+  "venue": "http://www.wikidata.org/entity/Q1347442",
+  "start": "1995-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Portland Trail Blazers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q1489399",
+  "start": "1974-01-01T00:00:00Z",
+  "end": "1985-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q180950",
+  "venue": "http://www.wikidata.org/entity/Q990430",
+  "start": "1978-01-01T00:00:00Z",
+  "end": "1985-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Oklahoma City Thunder"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169165",
+  "venue": "http://www.wikidata.org/entity/Q2739940",
+  "start": "1963-01-01T00:00:00Z",
+  "end": "1973-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Wizards"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q188143",
+  "venue": "http://www.wikidata.org/entity/Q599978",
+  "start": "1918-01-01T00:00:00Z",
+  "end": "1919-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Montreal Canadiens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169637",
+  "venue": "http://www.wikidata.org/entity/Q1142808",
+  "start": "1968-01-01T00:00:00Z",
+  "end": "1988-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Milwaukee Bucks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q162990",
+  "venue": "http://www.wikidata.org/entity/Q387157",
+  "start": "1994-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cleveland Cavaliers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q180950",
+  "venue": "http://www.wikidata.org/entity/Q977529",
+  "start": "1995-01-01T00:00:00Z",
+  "end": "2008-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Oklahoma City Thunder"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q162990",
+  "venue": "http://www.wikidata.org/entity/Q2982682",
+  "start": "1974-01-01T00:00:00Z",
+  "end": "1994-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cleveland Cavaliers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170649",
+  "venue": "http://www.wikidata.org/entity/Q756452",
+  "start": "1975-01-01T00:00:00Z",
+  "end": "1979-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Utah Jazz"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q163480",
+  "venue": "http://www.wikidata.org/entity/Q632138",
+  "start": "1988-01-01T00:00:00Z",
+  "end": "2002-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Charlotte Hornets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q172435",
+  "venue": "http://www.wikidata.org/entity/Q756452",
+  "start": "2006-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New Orleans Saints"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q93831",
+  "start": "1988-01-01T00:00:00Z",
+  "end": "2016-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170649",
+  "venue": "http://www.wikidata.org/entity/Q82294",
+  "start": "1991-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Utah Jazz"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169165",
+  "venue": "http://www.wikidata.org/entity/Q223240",
+  "start": "1997-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Wizards"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q188143",
+  "venue": "http://www.wikidata.org/entity/Q599978",
+  "start": "1909-01-01T00:00:00Z",
+  "end": "1910-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Montreal Canadiens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170649",
+  "venue": "http://www.wikidata.org/entity/Q6694553",
+  "start": "1974-01-01T00:00:00Z",
+  "end": "1975-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Utah Jazz"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q167253",
+  "venue": "http://www.wikidata.org/entity/Q549437",
+  "start": "1970-01-01T00:00:00Z",
+  "end": "1995-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Portland Trail Blazers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q7011384",
+  "start": "2016-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169661",
+  "venue": "http://www.wikidata.org/entity/Q211662",
+  "start": "1978-01-01T00:00:00Z",
+  "end": "1988-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Pistons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169165",
+  "venue": "http://www.wikidata.org/entity/Q2370898",
+  "start": "1962-01-01T00:00:00Z",
+  "end": "1963-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Wizards"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170649",
+  "venue": "http://www.wikidata.org/entity/Q6936134",
+  "start": "1974-01-01T00:00:00Z",
+  "end": "1975-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Utah Jazz"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q167615",
+  "venue": "http://www.wikidata.org/entity/Q2093647",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "CF Montréal"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q4653610",
+  "start": "1985-01-01T00:00:00Z",
+  "end": "1988-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169165",
+  "venue": "http://www.wikidata.org/entity/Q1666325",
+  "start": "1961-01-01T00:00:00Z",
+  "end": "1962-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Wizards"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q162954",
+  "venue": "http://www.wikidata.org/entity/Q2081796",
+  "start": "1975-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Denver Nuggets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q162954",
+  "venue": "http://www.wikidata.org/entity/Q795470",
+  "start": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Denver Nuggets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169661",
+  "venue": "http://www.wikidata.org/entity/Q5021351",
+  "start": "1957-01-01T00:00:00Z",
+  "end": "1961-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Pistons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q162954",
+  "venue": "http://www.wikidata.org/entity/Q5259698",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "1970-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Denver Nuggets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169138",
+  "venue": "http://www.wikidata.org/entity/Q1857422",
+  "start": "1988-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Miami Heat"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q162954",
+  "venue": "http://www.wikidata.org/entity/Q5259672",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "1975-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Denver Nuggets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q885674",
+  "start": "1955-01-01T00:00:00Z",
+  "end": "1957-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q172339",
+  "venue": "http://www.wikidata.org/entity/Q665434",
+  "start": "2005-01-01T00:00:00Z",
+  "end": "2007-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New Orleans Pelicans"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q170558",
+  "venue": "http://www.wikidata.org/entity/Q1072186",
+  "start": "1989-01-01T00:00:00Z",
+  "end": "1990-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Timberwolves"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q166105",
+  "venue": "http://www.wikidata.org/entity/Q14704450",
+  "start": "1972-01-01T00:00:00Z",
+  "end": "1974-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Kings"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169661",
+  "venue": "http://www.wikidata.org/entity/Q1201545",
+  "start": "1957-01-01T00:00:00Z",
+  "end": "1961-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Pistons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q162990",
+  "venue": "http://www.wikidata.org/entity/Q5132059",
+  "start": "1970-01-01T00:00:00Z",
+  "end": "1974-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cleveland Cavaliers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q169165",
+  "venue": "http://www.wikidata.org/entity/Q3656844",
+  "start": "1973-01-01T00:00:00Z",
+  "end": "1997-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Wizards"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q188143",
+  "venue": "http://www.wikidata.org/entity/Q544559",
+  "start": "1920-01-01T00:00:00Z",
+  "end": "1926-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Montreal Canadiens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q207735",
+  "venue": "http://www.wikidata.org/entity/Q1067700",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "St. Louis Blues"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q205033",
+  "venue": "http://www.wikidata.org/entity/Q3305514",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Bears",
+  "start": "2002-01-01T00:00:00Z",
+  "end": "2002-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q206297",
+  "venue": "http://www.wikidata.org/entity/Q2081796",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Colorado Avalanche",
+  "start": "1995-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194369",
+  "venue": "http://www.wikidata.org/entity/Q807966",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Islanders",
+  "start": "2015-01-01T00:00:00Z",
+  "end": "2020-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q191477",
+  "venue": "http://www.wikidata.org/entity/Q1189339",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Steelers",
+  "start": "1970-01-01T00:00:00Z",
+  "end": "2000-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q205973",
+  "venue": "http://www.wikidata.org/entity/Q1139489",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Edmonton Oilers",
+  "start": "1974-01-01T00:00:00Z",
+  "end": "2016-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q192890",
+  "venue": "http://www.wikidata.org/entity/Q832644",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Vancouver Canucks",
+  "start": "1970-01-01T00:00:00Z",
+  "end": "1995-08-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q201864",
+  "venue": "http://www.wikidata.org/entity/Q1810119",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Tampa Bay Lightning",
+  "start": "1993-01-01T00:00:00Z",
+  "end": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q192751",
+  "venue": "http://www.wikidata.org/entity/Q774138",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Anaheim Ducks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q193753",
+  "venue": "http://www.wikidata.org/entity/Q867160",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indianapolis Colts",
+  "start": "2008-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q206297",
+  "venue": "http://www.wikidata.org/entity/Q795470",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Colorado Avalanche",
+  "start": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q190618",
+  "venue": "http://www.wikidata.org/entity/Q10862290",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Giants"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q204220",
+  "venue": "http://www.wikidata.org/entity/Q761682",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Red Bull New York",
+  "start": "2010-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q203384",
+  "venue": "http://www.wikidata.org/entity/Q3331013",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Toronto Maple Leafs",
+  "start": "1917-01-01T00:00:00Z",
+  "end": "1931-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q192083",
+  "venue": "http://www.wikidata.org/entity/Q818735",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia Flyers",
+  "start": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q201864",
+  "venue": "http://www.wikidata.org/entity/Q940199",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Tampa Bay Lightning",
+  "start": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q205033",
+  "venue": "http://www.wikidata.org/entity/Q1052807",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Bears",
+  "start": "1921-01-01T00:00:00Z",
+  "end": "1970-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q205033",
+  "venue": "http://www.wikidata.org/entity/Q1132413",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Bears",
+  "start": "2003-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q206357",
+  "venue": "http://www.wikidata.org/entity/Q1421388",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Wild"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194369",
+  "venue": "http://www.wikidata.org/entity/Q48742753",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Islanders",
+  "start": "2021-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q205033",
+  "venue": "http://www.wikidata.org/entity/Q7597233",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Bears",
+  "start": "1920-01-01T00:00:00Z",
+  "end": "1920-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q192890",
+  "venue": "http://www.wikidata.org/entity/Q517318",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Vancouver Canucks",
+  "start": "1995-09-21T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q204357",
+  "venue": "http://www.wikidata.org/entity/Q200684",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "LA Galaxy"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q207980",
+  "venue": "http://www.wikidata.org/entity/Q302869",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Nashville Predators"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194116",
+  "venue": "http://www.wikidata.org/entity/Q18154984",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Red Wings",
+  "start": "2017-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q205973",
+  "venue": "http://www.wikidata.org/entity/Q5339055",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Edmonton Oilers",
+  "start": "1972-01-01T00:00:00Z",
+  "end": "1974-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194369",
+  "venue": "http://www.wikidata.org/entity/Q1048921",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Islanders",
+  "start": "1972-01-01T00:00:00Z",
+  "end": "2015-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q203384",
+  "venue": "http://www.wikidata.org/entity/Q406972",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Toronto Maple Leafs",
+  "start": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q206381",
+  "venue": "http://www.wikidata.org/entity/Q261863",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Jose Sharks",
+  "start": "1993-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194116",
+  "venue": "http://www.wikidata.org/entity/Q168579",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Red Wings",
+  "start": "1979-01-01T00:00:00Z",
+  "end": "2017-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q193643",
+  "venue": "http://www.wikidata.org/entity/Q1237181",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Penguins",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "2010-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194126",
+  "venue": "http://www.wikidata.org/entity/Q1147148",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Calgary Flames",
+  "start": "1980-01-01T00:00:00Z",
+  "end": "1983-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q193753",
+  "venue": "http://www.wikidata.org/entity/Q2092780",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indianapolis Colts",
+  "start": "1984-01-01T00:00:00Z",
+  "end": "2007-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q204627",
+  "venue": "http://www.wikidata.org/entity/Q223240",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Capitals",
+  "start": "1997-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q203008",
+  "venue": "http://www.wikidata.org/entity/Q186080",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Kings",
+  "start": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q193643",
+  "venue": "http://www.wikidata.org/entity/Q595460",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Penguins",
+  "start": "2010-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q205033",
+  "venue": "http://www.wikidata.org/entity/Q1132413",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Bears",
+  "start": "1971-01-01T00:00:00Z",
+  "end": "2001-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q204623",
+  "venue": "http://www.wikidata.org/entity/Q795526",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Florida Panthers",
+  "start": "1998-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q206312",
+  "venue": "http://www.wikidata.org/entity/Q111169373",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Coyotes",
+  "start": "2022-01-01T00:00:00Z",
+  "end": "2024-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q193390",
+  "venue": "http://www.wikidata.org/entity/Q373355",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New England Patriots"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q203013",
+  "venue": "http://www.wikidata.org/entity/Q1143666",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Ottawa Senators",
+  "start": "1992-01-01T00:00:00Z",
+  "end": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q192083",
+  "venue": "http://www.wikidata.org/entity/Q2085822",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia Flyers",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q203384",
+  "venue": "http://www.wikidata.org/entity/Q1814534",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Toronto Maple Leafs",
+  "start": "1931-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q204623",
+  "venue": "http://www.wikidata.org/entity/Q1857422",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Florida Panthers",
+  "start": "1993-01-01T00:00:00Z",
+  "end": "1998-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q206312",
+  "venue": "http://www.wikidata.org/entity/Q1421377",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Coyotes",
+  "start": "2003-01-01T00:00:00Z",
+  "end": "2022-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q204627",
+  "venue": "http://www.wikidata.org/entity/Q3656844",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Capitals",
+  "start": "1974-01-01T00:00:00Z",
+  "end": "1997-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194121",
+  "venue": "http://www.wikidata.org/entity/Q894567",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Bruins",
+  "start": "1928-01-01T00:00:00Z",
+  "end": "1995-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q206381",
+  "venue": "http://www.wikidata.org/entity/Q604015",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Jose Sharks",
+  "start": "1991-01-01T00:00:00Z",
+  "end": "1993-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q201857",
+  "venue": "http://www.wikidata.org/entity/Q39177",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Carolina Hurricanes",
+  "start": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194121",
+  "venue": "http://www.wikidata.org/entity/Q919959",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Bruins",
+  "start": "1924-01-01T00:00:00Z",
+  "end": "1928-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q201857",
+  "venue": "http://www.wikidata.org/entity/Q842952",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Carolina Hurricanes",
+  "start": "1997-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q196107",
+  "venue": "http://www.wikidata.org/entity/Q612227",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Vancouver Whitecaps FC",
+  "start": "2011-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q203013",
+  "venue": "http://www.wikidata.org/entity/Q1327290",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Ottawa Senators",
+  "start": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q205973",
+  "venue": "http://www.wikidata.org/entity/Q5339036",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Edmonton Oilers",
+  "start": "2016-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q204220",
+  "venue": "http://www.wikidata.org/entity/Q375365",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Red Bull New York",
+  "start": "1996-01-01T00:00:00Z",
+  "end": "2009-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q201864",
+  "venue": "http://www.wikidata.org/entity/Q1384652",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Tampa Bay Lightning",
+  "start": "1992-01-01T00:00:00Z",
+  "end": "1993-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q191477",
+  "venue": "http://www.wikidata.org/entity/Q1067148",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Steelers",
+  "start": "2001-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q188984",
+  "venue": "http://www.wikidata.org/entity/Q186125",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Rangers",
+  "start": "1968-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q192081",
+  "venue": "http://www.wikidata.org/entity/Q538218",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New Jersey Devils",
+  "start": "1982-01-01T00:00:00Z",
+  "end": "2007-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q192081",
+  "venue": "http://www.wikidata.org/entity/Q849027",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New Jersey Devils",
+  "start": "2007-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194369",
+  "venue": "http://www.wikidata.org/entity/Q1048921",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Islanders",
+  "start": "2018-01-01T00:00:00Z",
+  "end": "2021-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q196107",
+  "venue": "http://www.wikidata.org/entity/Q3053249",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Vancouver Whitecaps FC",
+  "start": "2011-01-01T00:00:00Z",
+  "end": "2011-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194126",
+  "venue": "http://www.wikidata.org/entity/Q1140083",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Calgary Flames",
+  "start": "1983-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q206312",
+  "venue": "http://www.wikidata.org/entity/Q1538690",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Coyotes",
+  "start": "1996-01-01T00:00:00Z",
+  "end": "2003-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q203008",
+  "venue": "http://www.wikidata.org/entity/Q639129",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Kings",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q204862",
+  "venue": "http://www.wikidata.org/entity/Q838284",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Dallas Cowboys",
+  "start": "2009-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194121",
+  "venue": "http://www.wikidata.org/entity/Q432105",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Bruins",
+  "start": "1995-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q207507",
+  "venue": "http://www.wikidata.org/entity/Q166503",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Columbus Blue Jackets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q188984",
+  "venue": "http://www.wikidata.org/entity/Q6728098",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Rangers",
+  "start": "1926-01-01T00:00:00Z",
+  "end": "1968-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194116",
+  "venue": "http://www.wikidata.org/entity/Q1201545",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Red Wings",
+  "start": "1927-01-01T00:00:00Z",
+  "end": "1979-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q194116",
+  "venue": "http://www.wikidata.org/entity/Q8024565",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Red Wings",
+  "start": "1926-01-01T00:00:00Z",
+  "end": "1927-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q193753",
+  "venue": "http://www.wikidata.org/entity/Q2748739",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indianapolis Colts",
+  "start": "1953-01-01T00:00:00Z",
+  "end": "1983-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q504309",
+  "venue": "http://www.wikidata.org/entity/Q253546",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "St. Louis Cardinals"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q324523",
+  "venue": "http://www.wikidata.org/entity/Q27768421",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Las Vegas Raiders",
+  "start": "2020-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q391353",
+  "venue": "http://www.wikidata.org/entity/Q1514798",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Real Salt Lake"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q976396",
+  "venue": "http://www.wikidata.org/entity/Q3106621",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Clippers",
+  "start": "1978-01-01T00:00:00Z",
+  "end": "1984-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q848103",
+  "venue": "http://www.wikidata.org/entity/Q1339293",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Milwaukee Brewers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q461595",
+  "venue": "http://www.wikidata.org/entity/Q3314569",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Braves",
+  "start": "1953-01-01T00:00:00Z",
+  "end": "1965-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q461595",
+  "venue": "http://www.wikidata.org/entity/Q49136",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Braves",
+  "start": "1914-01-01T00:00:00Z",
+  "end": "1915-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q330120",
+  "venue": "http://www.wikidata.org/entity/Q806673",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Carolina Panthers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q976396",
+  "venue": "http://www.wikidata.org/entity/Q1814534",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Clippers",
+  "start": "1971-01-01T00:00:00Z",
+  "end": "1974-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q421009",
+  "venue": "http://www.wikidata.org/entity/Q1141343",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Tampa Bay Mutiny",
+  "dissolved": "2001-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q530764",
+  "venue": "http://www.wikidata.org/entity/Q600226",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Quebec Nordiques",
+  "dissolved": "1995-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1357111",
+  "venue": "http://www.wikidata.org/entity/Q7601833",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Reign FC",
+  "start": "2013-01-01T00:00:00Z",
+  "end": "2013-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q337377",
+  "venue": "http://www.wikidata.org/entity/Q849784",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Rams",
+  "start": "1946-01-01T00:00:00Z",
+  "end": "1979-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q825838",
+  "venue": "http://www.wikidata.org/entity/Q3495641",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Nationals",
+  "start": "1969-01-01T00:00:00Z",
+  "end": "1976-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q604879",
+  "venue": "http://www.wikidata.org/entity/Q1415967",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Twins",
+  "start": "1961-01-01T00:00:00Z",
+  "end": "1981-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q466586",
+  "venue": "http://www.wikidata.org/entity/Q1193117",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Mariners",
+  "start": "1999-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q826751",
+  "venue": "http://www.wikidata.org/entity/Q153824",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cincinnati Reds",
+  "start": "1970-01-01T00:00:00Z",
+  "end": "2002-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q272223",
+  "venue": "http://www.wikidata.org/entity/Q635117",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Jacksonville Jaguars"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1357111",
+  "venue": "http://www.wikidata.org/entity/Q6588210",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Reign FC",
+  "start": "2014-01-01T00:00:00Z",
+  "end": "2018-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q324523",
+  "venue": "http://www.wikidata.org/entity/Q1147732",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Las Vegas Raiders",
+  "start": "1966-01-01T00:00:00Z",
+  "end": "1981-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q976396",
+  "venue": "http://www.wikidata.org/entity/Q2927640",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Clippers",
+  "start": "1970-01-01T00:00:00Z",
+  "end": "1978-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q308966",
+  "venue": "http://www.wikidata.org/entity/Q298585",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Francisco Giants"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q461595",
+  "venue": "http://www.wikidata.org/entity/Q1150936",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Braves",
+  "start": "1997-01-01T00:00:00Z",
+  "end": "2016-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q976396",
+  "venue": "http://www.wikidata.org/entity/Q1571403",
+  "start": "1984-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Clippers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q329816",
+  "venue": "http://www.wikidata.org/entity/Q1634492",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Texas Rangers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q324523",
+  "venue": "http://www.wikidata.org/entity/Q1147732",
+  "start": "1995-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Las Vegas Raiders"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1447181",
+  "venue": "http://www.wikidata.org/entity/Q7038812",
+  "start": "2009-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Gotham FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q272220",
+  "venue": "http://www.wikidata.org/entity/Q849784",
+  "start": "1960-01-01T00:00:00Z",
+  "end": "1960-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Chargers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q849315",
+  "venue": "http://www.wikidata.org/entity/Q1139021",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "California Golden Seals",
+  "dissolved": "1976-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q276539",
+  "venue": "http://www.wikidata.org/entity/Q2748739",
+  "start": "1996-09-01T00:00:00Z",
+  "end": "1997-12-14T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Baltimore Ravens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1446672",
+  "venue": "http://www.wikidata.org/entity/Q262291",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Portland Thorns FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q974705",
+  "venue": "http://www.wikidata.org/entity/Q807966",
+  "start": "2020-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Liberty"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q466586",
+  "venue": "http://www.wikidata.org/entity/Q990430",
+  "start": "1977-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Mariners"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q329812",
+  "venue": "http://www.wikidata.org/entity/Q431094",
+  "start": "2008-01-01T00:00:00Z",
+  "end": "2010-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sporting Kansas City"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q513372",
+  "venue": "http://www.wikidata.org/entity/Q3785713",
+  "start": "1949-01-01T00:00:00Z",
+  "end": "1953-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indianapolis Olympians",
+  "dissolved": "1953-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q825838",
+  "venue": "http://www.wikidata.org/entity/Q153312",
+  "start": "2005-01-01T00:00:00Z",
+  "end": "2007-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Nationals"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q329812",
+  "venue": "http://www.wikidata.org/entity/Q544553",
+  "start": "1995-01-01T00:00:00Z",
+  "end": "2007-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sporting Kansas City"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q327238",
+  "venue": "http://www.wikidata.org/entity/Q796351",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Toronto FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q974705",
+  "venue": "http://www.wikidata.org/entity/Q849027",
+  "start": "2011-01-01T00:00:00Z",
+  "end": "2013-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Liberty"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q335169",
+  "venue": "http://www.wikidata.org/entity/Q633613",
+  "start": "1991-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago White Sox"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q308683",
+  "venue": "http://www.wikidata.org/entity/Q1132413",
+  "start": "2020-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Fire FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1446108",
+  "venue": "http://www.wikidata.org/entity/Q5203387",
+  "start": "2018-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Spirit"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q308683",
+  "venue": "http://www.wikidata.org/entity/Q4887216",
+  "start": "2002-01-01T00:00:00Z",
+  "end": "2003-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Fire FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q826751",
+  "venue": "http://www.wikidata.org/entity/Q7126271",
+  "start": "1902-01-01T00:00:00Z",
+  "end": "1911-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cincinnati Reds"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q825838",
+  "venue": "http://www.wikidata.org/entity/Q517545",
+  "start": "2008-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Nationals"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q862647",
+  "venue": "http://www.wikidata.org/entity/Q1867553",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Miami Fusion",
+  "dissolved": "2001-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q337377",
+  "venue": "http://www.wikidata.org/entity/Q849784",
+  "start": "2016-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Rams"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q121783",
+  "venue": "http://www.wikidata.org/entity/Q745327",
+  "start": "1947-01-01T00:00:00Z",
+  "end": "1960-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Lakers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q826751",
+  "venue": "http://www.wikidata.org/entity/Q6508941",
+  "start": "1884-01-01T00:00:00Z",
+  "end": "1901-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cincinnati Reds"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q461595",
+  "venue": "http://www.wikidata.org/entity/Q5160829",
+  "start": "1894-01-01T00:00:00Z",
+  "end": "1894-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Braves"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q604879",
+  "venue": "http://www.wikidata.org/entity/Q5608924",
+  "start": "1911-01-01T00:00:00Z",
+  "end": "1960-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Twins"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q536458",
+  "venue": "http://www.wikidata.org/entity/Q387157",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cleveland Rockers",
+  "dissolved": "2003-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q604879",
+  "venue": "http://www.wikidata.org/entity/Q4949942",
+  "start": "1903-01-01T00:00:00Z",
+  "end": "1910-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Twins"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1357111",
+  "venue": "http://www.wikidata.org/entity/Q2962638",
+  "start": "2019-01-01T00:00:00Z",
+  "end": "2021-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Reign FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q504339",
+  "venue": "http://www.wikidata.org/entity/Q3418115",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Athletics"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1329633",
+  "venue": "http://www.wikidata.org/entity/Q186080",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Sparks"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q1148233",
+  "venue": "http://www.wikidata.org/entity/Q285467",
+  "start": "1977-01-01T00:00:00Z",
+  "end": "2004-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Montreal Expos",
+  "dissolved": "2005-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1071986",
+  "venue": "http://www.wikidata.org/entity/Q999781",
+  "start": "2009-01-01T00:00:00Z",
+  "end": "2011-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Stars FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q796358",
+  "venue": "http://www.wikidata.org/entity/Q3547208",
+  "start": "2006-01-01T00:00:00Z",
+  "end": "2009-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Sky"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1071986",
+  "venue": "http://www.wikidata.org/entity/Q999781",
+  "start": "2016-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Stars FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q308683",
+  "venue": "http://www.wikidata.org/entity/Q999781",
+  "start": "2006-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Fire FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q272220",
+  "venue": "http://www.wikidata.org/entity/Q19520501",
+  "start": "2020-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Chargers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1071986",
+  "venue": "http://www.wikidata.org/entity/Q7930735",
+  "start": "2011-01-01T00:00:00Z",
+  "end": "2015-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Stars FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q974705",
+  "venue": "http://www.wikidata.org/entity/Q7987239",
+  "start": "2018-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Liberty"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q121783",
+  "venue": "http://www.wikidata.org/entity/Q1571403",
+  "start": "1960-01-01T00:00:00Z",
+  "end": "1967-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Lakers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q271880",
+  "venue": "http://www.wikidata.org/entity/Q1142586",
+  "start": "2002-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Lions"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q461595",
+  "venue": "http://www.wikidata.org/entity/Q11335096",
+  "start": "1915-01-01T00:00:00Z",
+  "end": "1952-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Braves"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q308683",
+  "venue": "http://www.wikidata.org/entity/Q1132413",
+  "start": "1998-01-01T00:00:00Z",
+  "end": "2001-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Fire FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q328313",
+  "venue": "http://www.wikidata.org/entity/Q176460",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Dynamo FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q1031200",
+  "venue": "http://www.wikidata.org/entity/Q262291",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Portland Timbers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q604879",
+  "venue": "http://www.wikidata.org/entity/Q1156635",
+  "start": "2010-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Twins"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q461595",
+  "venue": "http://www.wikidata.org/entity/Q641243",
+  "start": "1966-01-01T00:00:00Z",
+  "end": "1996-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Braves"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q848117",
+  "venue": "http://www.wikidata.org/entity/Q1193671",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Astros"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q826751",
+  "venue": "http://www.wikidata.org/entity/Q979975",
+  "start": "2003-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cincinnati Reds"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q1148233",
+  "venue": "http://www.wikidata.org/entity/Q3495641",
+  "start": "1969-01-01T00:00:00Z",
+  "end": "1976-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Montreal Expos",
+  "dissolved": "2005-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1126243",
+  "venue": "http://www.wikidata.org/entity/Q2056942",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Connecticut Sun"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q419974",
+  "venue": "http://www.wikidata.org/entity/Q1587879",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Breakers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q419974",
+  "venue": "http://www.wikidata.org/entity/Q5276713",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Breakers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q337377",
+  "venue": "http://www.wikidata.org/entity/Q1292739",
+  "start": "1995-01-01T00:00:00Z",
+  "end": "2015-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Rams"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q121783",
+  "venue": "http://www.wikidata.org/entity/Q186080",
+  "start": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Lakers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q457163",
+  "venue": "http://www.wikidata.org/entity/Q65045869",
+  "start": "2021-07-03T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Columbus Crew"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q337758",
+  "venue": "http://www.wikidata.org/entity/Q7419343",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Francisco 49ers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q826751",
+  "venue": "http://www.wikidata.org/entity/Q3003747",
+  "start": "1912-01-01T00:00:00Z",
+  "end": "1970-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cincinnati Reds"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1274643",
+  "venue": "http://www.wikidata.org/entity/Q1538690",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Phoenix Mercury"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q457163",
+  "venue": "http://www.wikidata.org/entity/Q774694",
+  "start": "1996-01-01T00:00:00Z",
+  "end": "1998-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Columbus Crew"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1446108",
+  "venue": "http://www.wikidata.org/entity/Q55886020",
+  "start": "2020-01-01T00:00:00Z",
+  "end": "2022-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Spirit"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q457163",
+  "venue": "http://www.wikidata.org/entity/Q1112858",
+  "start": "1999-05-15T00:00:00Z",
+  "end": "2021-06-20T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Columbus Crew"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q308683",
+  "venue": "http://www.wikidata.org/entity/Q1132413",
+  "start": "2003-01-01T00:00:00Z",
+  "end": "2005-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Fire FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q309095",
+  "venue": "http://www.wikidata.org/entity/Q373355",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New England Revolution"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q472741",
+  "venue": "http://www.wikidata.org/entity/Q656928",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Winnipeg Jets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q337377",
+  "venue": "http://www.wikidata.org/entity/Q19520501",
+  "start": "2020-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Rams"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q272220",
+  "venue": "http://www.wikidata.org/entity/Q200684",
+  "start": "2017-01-01T00:00:00Z",
+  "end": "2020-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Chargers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1357111",
+  "venue": "http://www.wikidata.org/entity/Q612736",
+  "start": "2022-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Reign FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1447181",
+  "venue": "http://www.wikidata.org/entity/Q761682",
+  "start": "2020-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Gotham FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q796358",
+  "venue": "http://www.wikidata.org/entity/Q16991688",
+  "start": "2018-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Sky"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q1446108",
+  "venue": "http://www.wikidata.org/entity/Q5302957",
+  "start": "2013-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Spirit"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q272059",
+  "venue": "http://www.wikidata.org/entity/Q7007552",
+  "start": "2017-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Falcons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q272059",
+  "venue": "http://www.wikidata.org/entity/Q1058931",
+  "start": "1992-01-01T00:00:00Z",
+  "end": "2016-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Falcons"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q272220",
+  "venue": "http://www.wikidata.org/entity/Q4850213",
+  "start": "1961-01-01T00:00:00Z",
+  "end": "1966-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Chargers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q461595",
+  "venue": "http://www.wikidata.org/entity/Q6646308",
+  "start": "1871-01-01T00:00:00Z",
+  "end": "1914-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Braves"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q826751",
+  "venue": "http://www.wikidata.org/entity/Q4855985",
+  "start": "1881-01-01T00:00:00Z",
+  "end": "1883-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cincinnati Reds"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q388858",
+  "venue": "http://www.wikidata.org/entity/Q1129916",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Colorado Rockies"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q329812",
+  "venue": "http://www.wikidata.org/entity/Q1787141",
+  "start": "2011-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sporting Kansas City"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q974705",
+  "venue": "http://www.wikidata.org/entity/Q186125",
+  "start": "2014-01-01T00:00:00Z",
+  "end": "2017-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Liberty"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q320476",
+  "venue": "http://www.wikidata.org/entity/Q1141343",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Tampa Bay Buccaneers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q320484",
+  "venue": "http://www.wikidata.org/entity/Q1142992",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Tennessee Titans"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q272220",
+  "venue": "http://www.wikidata.org/entity/Q956072",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "2016-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Chargers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q604879",
+  "venue": "http://www.wikidata.org/entity/Q1072186",
+  "start": "1982-01-01T00:00:00Z",
+  "end": "2009-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Twins"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q830968",
+  "venue": "http://www.wikidata.org/entity/Q919959",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Hartford Whalers",
+  "dissolved": "1997-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q604879",
+  "venue": "http://www.wikidata.org/entity/Q4744320",
+  "start": "1901-01-01T00:00:00Z",
+  "end": "1902-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Twins"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q902512",
+  "venue": "http://www.wikidata.org/entity/Q3307175",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota North Stars",
+  "dissolved": "1993-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q337377",
+  "venue": "http://www.wikidata.org/entity/Q531897",
+  "start": "1980-01-01T00:00:00Z",
+  "end": "1994-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Rams"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q825838",
+  "venue": "http://www.wikidata.org/entity/Q285467",
+  "start": "1977-01-01T00:00:00Z",
+  "end": "2004-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Nationals"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1067358",
+  "venue": "http://www.wikidata.org/entity/Q632138",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Charlotte Sting",
+  "dissolved": "2007-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q121783",
+  "venue": "http://www.wikidata.org/entity/Q639129",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Lakers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q974705",
+  "venue": "http://www.wikidata.org/entity/Q186125",
+  "start": "1997-01-01T00:00:00Z",
+  "end": "2010-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Liberty"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q461595",
+  "venue": "http://www.wikidata.org/entity/Q17003430",
+  "start": "2017-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Braves"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q276539",
+  "venue": "http://www.wikidata.org/entity/Q1141336",
+  "start": "1998-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Baltimore Ravens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q324523",
+  "venue": "http://www.wikidata.org/entity/Q849784",
+  "start": "1982-01-01T00:00:00Z",
+  "end": "1994-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Las Vegas Raiders"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q976396",
+  "venue": "http://www.wikidata.org/entity/Q186080",
+  "start": "1999-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Clippers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q121783",
+  "venue": "http://www.wikidata.org/entity/Q3315539",
+  "start": "1947-01-01T00:00:00Z",
+  "end": "1959-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Lakers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q334634",
+  "venue": "http://www.wikidata.org/entity/Q247420",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Dodgers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q796358",
+  "venue": "http://www.wikidata.org/entity/Q1336027",
+  "start": "2010-01-01T00:00:00Z",
+  "end": "2017-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chicago Sky"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q572134",
+  "venue": "http://www.wikidata.org/entity/Q6083131",
+  "start": "1969-01-01T00:00:00Z",
+  "end": "1972-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Brooklyn Nets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q20855983",
+  "venue": "http://www.wikidata.org/entity/Q3342107",
+  "start": "2016-01-01T00:00:00Z",
+  "end": "2020-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "FC Cincinnati"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q572134",
+  "venue": "http://www.wikidata.org/entity/Q849027",
+  "start": "2010-01-01T00:00:00Z",
+  "end": "2012-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Brooklyn Nets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1465192",
+  "venue": "http://www.wikidata.org/entity/Q223240",
+  "start": "1998-01-01T00:00:00Z",
+  "end": "2018-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Mystics"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q721134",
+  "venue": "http://www.wikidata.org/entity/Q1194586",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Diego Padres"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q1573571",
+  "venue": "http://www.wikidata.org/entity/Q4865692",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Hamilton Tigers",
+  "dissolved": "1925-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q653772",
+  "venue": "http://www.wikidata.org/entity/Q1151177",
+  "start": "2001-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Pirates"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q652879",
+  "venue": "http://www.wikidata.org/entity/Q1368138",
+  "start": "2012-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Miami Marlins"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1541588",
+  "venue": "http://www.wikidata.org/entity/Q93831",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sacramento Monarchs",
+  "dissolved": "2009-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q135195444",
+  "venue": "http://www.wikidata.org/entity/Q387157",
+  "start": "2028-01-01T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cleveland Sirens"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q124167247",
+  "venue": "http://www.wikidata.org/entity/Q583085",
+  "teamLabel": "2024 Washington Commanders season"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q692417",
+  "venue": "http://www.wikidata.org/entity/Q1072882",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York Mets"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q113517128",
+  "venue": "http://www.wikidata.org/entity/Q373355",
+  "start": "2002-05-11T00:00:00Z",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New England Revolution"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q42333021",
+  "venue": "http://www.wikidata.org/entity/Q1888848",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Las Vegas Aces"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q125521245",
+  "venue": "http://www.wikidata.org/entity/Q15262098",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Golden State Valkyries"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1631017",
+  "venue": "http://www.wikidata.org/entity/Q545007",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indiana Fever",
+  "start": "2000-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q3276051",
+  "venue": "http://www.wikidata.org/entity/Q14689935",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "FC Kansas City",
+  "start": "2012-01-01T00:00:00Z",
+  "end": "2013-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q650840",
+  "venue": "http://www.wikidata.org/entity/Q912770",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia Phillies"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q47005781",
+  "venue": "http://www.wikidata.org/entity/Q1514798",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Utah Royals FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q650865",
+  "venue": "http://www.wikidata.org/entity/Q1810119",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Tampa Bay Rays"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q1469370",
+  "venue": "http://www.wikidata.org/entity/Q3041488",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Pirates",
+  "dissolved": "1930-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q575370",
+  "venue": "http://www.wikidata.org/entity/Q3046470",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Jose Earthquakes",
+  "start": "2014-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q572134",
+  "venue": "http://www.wikidata.org/entity/Q1048921",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Brooklyn Nets",
+  "start": "1972-01-01T00:00:00Z",
+  "end": "1977-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q131632104",
+  "venue": "http://www.wikidata.org/entity/Q583085",
+  "teamLabel": "2025 Washington Commanders season"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q572134",
+  "venue": "http://www.wikidata.org/entity/Q14706822",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Brooklyn Nets",
+  "start": "1968-01-01T00:00:00Z",
+  "end": "1969-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q3276051",
+  "venue": "http://www.wikidata.org/entity/Q20800625",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "FC Kansas City",
+  "start": "2015-01-01T00:00:00Z",
+  "end": "2017-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q136955774",
+  "venue": "http://www.wikidata.org/entity/Q7007552",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta City FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q1469113",
+  "venue": "http://www.wikidata.org/entity/Q3413952",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Quebec Bulldogs",
+  "dissolved": "1920-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q756160",
+  "venue": "http://www.wikidata.org/entity/Q1123297",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Dream",
+  "start": "2008-01-01T00:00:00Z",
+  "end": "2016-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1631017",
+  "venue": "http://www.wikidata.org/entity/Q545007",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indiana Fever",
+  "start": "2022-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q3276051",
+  "venue": "http://www.wikidata.org/entity/Q1787141",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "FC Kansas City"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q653772",
+  "venue": "http://www.wikidata.org/entity/Q7303060",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Pirates",
+  "start": "1884-01-01T00:00:00Z",
+  "end": "1890-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q756160",
+  "venue": "http://www.wikidata.org/entity/Q48818019",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Dream",
+  "start": "2020-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q13361030",
+  "venue": "http://www.wikidata.org/entity/Q753529",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "New York City FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q655386",
+  "venue": "http://www.wikidata.org/entity/Q420129",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Miami Sol",
+  "dissolved": "2002-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q124322952",
+  "venue": "http://www.wikidata.org/entity/Q18749284",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Boston Legacy FC",
+  "start": "2026-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q2354728",
+  "venue": "http://www.wikidata.org/entity/Q104857179",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sheboygan Redskins",
+  "start": "1938-01-01T00:00:00Z",
+  "end": "1942-01-01T00:00:00Z",
+  "dissolved": "1951-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q2928124",
+  "venue": "http://www.wikidata.org/entity/Q4852825",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Baltimore Bullets",
+  "start": "1944-01-01T00:00:00Z",
+  "end": "1954-01-01T00:00:00Z",
+  "dissolved": "1954-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q653772",
+  "venue": "http://www.wikidata.org/entity/Q5421611",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Pirates"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q572134",
+  "venue": "http://www.wikidata.org/entity/Q538218",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Brooklyn Nets",
+  "start": "1981-01-01T00:00:00Z",
+  "end": "2010-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q756160",
+  "venue": "http://www.wikidata.org/entity/Q1492102",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Dream",
+  "start": "2017-01-01T00:00:00Z",
+  "end": "2018-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q130329996",
+  "venue": "http://www.wikidata.org/entity/Q1347442",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Portland Fire"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q15303416",
+  "venue": "http://www.wikidata.org/entity/Q176460",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Dash"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q131926583",
+  "venue": "http://www.wikidata.org/entity/Q1147732",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Oakland Athletics",
+  "dissolved": "2024-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1544869",
+  "venue": "http://www.wikidata.org/entity/Q977529",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Storm"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q125879905",
+  "venue": "http://www.wikidata.org/entity/Q541481",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Toronto Tempo"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1631017",
+  "venue": "http://www.wikidata.org/entity/Q3785713",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Indiana Fever",
+  "start": "2020-01-01T00:00:00Z",
+  "end": "2022-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q3307390",
+  "venue": "http://www.wikidata.org/entity/Q517318",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Vancouver Grizzlies",
+  "start": "1995-01-01T00:00:00Z",
+  "end": "2001-01-01T00:00:00Z",
+  "dissolved": "2001-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q19828435",
+  "venue": "http://www.wikidata.org/entity/Q22096631",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota United FC",
+  "start": "2019-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q642433",
+  "venue": "http://www.wikidata.org/entity/Q200684",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Chivas USA",
+  "dissolved": "2014-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1479748",
+  "venue": "http://www.wikidata.org/entity/Q2435324",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Houston Comets",
+  "dissolved": "2008-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q60643348",
+  "venue": "http://www.wikidata.org/entity/Q56278477",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Austin FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q97609993",
+  "venue": "http://www.wikidata.org/entity/Q22096111",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Angel City FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q650816",
+  "venue": "http://www.wikidata.org/entity/Q6662766",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Baltimore Orioles",
+  "start": "1895-01-01T00:00:00Z",
+  "end": "1901-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q47518754",
+  "venue": "http://www.wikidata.org/entity/Q47528203",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Nashville SC",
+  "start": "2022-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q107324446",
+  "venue": "http://www.wikidata.org/entity/Q100272042",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Diego Wave FC",
+  "start": "2022-09-17T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q15214308",
+  "venue": "http://www.wikidata.org/entity/Q199359",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Orlando City SC",
+  "end": "2016-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q107324446",
+  "venue": "http://www.wikidata.org/entity/Q7825672",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Diego Wave FC",
+  "start": "2022-03-01T00:00:00Z",
+  "end": "2022-08-20T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q2354728",
+  "venue": "http://www.wikidata.org/entity/Q7492276",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Sheboygan Redskins",
+  "start": "1942-01-01T00:00:00Z",
+  "end": "1951-01-01T00:00:00Z",
+  "dissolved": "1951-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q132067920",
+  "venue": "http://www.wikidata.org/entity/Q141491796",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Denver Summit FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q642553",
+  "venue": "http://www.wikidata.org/entity/Q1154053",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Cleveland Guardians"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q18380286",
+  "venue": "http://www.wikidata.org/entity/Q22096111",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q20855983",
+  "venue": "http://www.wikidata.org/entity/Q54465634",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "FC Cincinnati",
+  "start": "2021-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q572134",
+  "venue": "http://www.wikidata.org/entity/Q6686804",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Brooklyn Nets",
+  "start": "1977-01-01T00:00:00Z",
+  "end": "1981-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q575370",
+  "venue": "http://www.wikidata.org/entity/Q999392",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Jose Earthquakes"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q652879",
+  "venue": "http://www.wikidata.org/entity/Q864339",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Miami Marlins",
+  "start": "1993-01-01T00:00:00Z",
+  "end": "2011-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q19828435",
+  "venue": "http://www.wikidata.org/entity/Q3512039",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota United FC",
+  "start": "2017-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q15214308",
+  "venue": "http://www.wikidata.org/entity/Q16846942",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Orlando City SC",
+  "start": "2017-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q127777377",
+  "venue": "http://www.wikidata.org/entity/Q3314569",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Milwaukee Braves",
+  "dissolved": "1965-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q743309",
+  "venue": "http://www.wikidata.org/entity/Q531897",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Los Angeles Angels"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q689874",
+  "venue": "http://www.wikidata.org/entity/Q1637843",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Philadelphia Union"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q650816",
+  "venue": "http://www.wikidata.org/entity/Q7579980",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Baltimore Orioles",
+  "start": "1902-01-01T00:00:00Z",
+  "end": "1953-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q24725640",
+  "venue": "http://www.wikidata.org/entity/Q3338973",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Vegas Golden Knights"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1465192",
+  "venue": "http://www.wikidata.org/entity/Q30488454",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Washington Mystics",
+  "start": "2019-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q3360254",
+  "venue": "http://www.wikidata.org/entity/Q14688290",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Anderson Packers",
+  "start": "1949-01-01T00:00:00Z",
+  "end": "1950-01-01T00:00:00Z",
+  "dissolved": "1951-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q47518754",
+  "venue": "http://www.wikidata.org/entity/Q1142992",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Nashville SC",
+  "start": "2020-01-01T00:00:00Z",
+  "end": "2021-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q576406",
+  "venue": "http://www.wikidata.org/entity/Q1165024",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Winnipeg Jets",
+  "dissolved": "1996-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q642291",
+  "venue": "http://www.wikidata.org/entity/Q1140457",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "FC Dallas"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q756160",
+  "venue": "http://www.wikidata.org/entity/Q1123297",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta Dream",
+  "start": "2019-01-01T00:00:00Z",
+  "end": "2019-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q59422166",
+  "venue": "http://www.wikidata.org/entity/Q977529",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Kraken"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q650855",
+  "venue": "http://www.wikidata.org/entity/Q868482",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Detroit Tigers"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215884",
+  "team": "http://www.wikidata.org/entity/Q137731550",
+  "venue": "http://www.wikidata.org/entity/Q583085",
+  "teamLabel": "2026 Washington Commanders season"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q744530",
+  "venue": "http://www.wikidata.org/entity/Q1737017",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Kansas City Royals"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q653772",
+  "venue": "http://www.wikidata.org/entity/Q1963954",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Pirates",
+  "start": "1909-01-01T00:00:00Z",
+  "end": "1970-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q21334944",
+  "venue": "http://www.wikidata.org/entity/Q3012439",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Dallas Wings",
+  "start": "2026-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q642408",
+  "venue": "http://www.wikidata.org/entity/Q1210268",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Colorado Rapids"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q650816",
+  "venue": "http://www.wikidata.org/entity/Q2748739",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Baltimore Orioles",
+  "start": "1954-01-01T00:00:00Z",
+  "end": "1991-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q572134",
+  "venue": "http://www.wikidata.org/entity/Q807966",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Brooklyn Nets",
+  "start": "2012-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q21334944",
+  "venue": "http://www.wikidata.org/entity/Q2982974",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Dallas Wings",
+  "start": "2016-01-01T00:00:00Z",
+  "end": "2025-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q650829",
+  "venue": "http://www.wikidata.org/entity/Q76318",
+  "teamCountry": "http://www.wikidata.org/entity/Q16",
+  "teamLabel": "Toronto Blue Jays"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q572134",
+  "venue": "http://www.wikidata.org/entity/Q7691702",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Brooklyn Nets",
+  "start": "1967-01-01T00:00:00Z",
+  "end": "1968-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q119010920",
+  "venue": "http://www.wikidata.org/entity/Q3046470",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Bay FC",
+  "start": "2024-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q78944434",
+  "venue": "http://www.wikidata.org/entity/Q806673",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Charlotte FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q16836317",
+  "venue": "http://www.wikidata.org/entity/Q7007552",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta United FC",
+  "start": "2017-09-10T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q104804155",
+  "venue": "http://www.wikidata.org/entity/Q1787141",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Kansas City Current",
+  "start": "2022-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q28169542",
+  "venue": "http://www.wikidata.org/entity/Q2540855",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "North Carolina Courage",
+  "start": "2017-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q104804155",
+  "venue": "http://www.wikidata.org/entity/Q431094",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Kansas City Current",
+  "start": "2021-01-01T00:00:00Z",
+  "end": "2021-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1470412",
+  "venue": "http://www.wikidata.org/entity/Q1347442",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Portland Fire",
+  "dissolved": "2002-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q632511",
+  "venue": "http://www.wikidata.org/entity/Q612736",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Seattle Sounders FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q653772",
+  "venue": "http://www.wikidata.org/entity/Q1189339",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Pittsburgh Pirates",
+  "start": "1970-01-01T00:00:00Z",
+  "end": "2000-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q726423",
+  "venue": "http://www.wikidata.org/entity/Q5259672",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Denver Nuggets",
+  "start": "1948-01-01T00:00:00Z",
+  "end": "1950-01-01T00:00:00Z",
+  "dissolved": "1950-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q97079547",
+  "venue": "http://www.wikidata.org/entity/Q73513074",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Racing Louisville FC"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1215892",
+  "team": "http://www.wikidata.org/entity/Q125520712",
+  "venue": "http://www.wikidata.org/entity/Q82294",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Utah Mammoth"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q3276051",
+  "venue": "http://www.wikidata.org/entity/Q20807417",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "FC Kansas City",
+  "start": "2014-01-01T00:00:00Z",
+  "end": "2014-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q155223",
+  "team": "http://www.wikidata.org/entity/Q3128787",
+  "venue": "http://www.wikidata.org/entity/Q6801072",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Waterloo Hawks",
+  "start": "1948-01-01T00:00:00Z",
+  "end": "1951-01-01T00:00:00Z",
+  "dissolved": "1951-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q2117747",
+  "venue": "http://www.wikidata.org/entity/Q1765909",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Western New York Flash",
+  "dissolved": "2017-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q66642491",
+  "venue": "http://www.wikidata.org/entity/Q30591730",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "St. Louis City SC",
+  "start": "2023-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q16844931",
+  "venue": "http://www.wikidata.org/entity/Q65240568",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Inter Miami CF"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q2593221",
+  "team": "http://www.wikidata.org/entity/Q1474850",
+  "venue": "http://www.wikidata.org/entity/Q282675",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Minnesota Lynx"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q16836317",
+  "venue": "http://www.wikidata.org/entity/Q2907951",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Atlanta United FC",
+  "start": "2017-03-05T00:00:00Z",
+  "end": "2017-07-29T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q18543",
+  "team": "http://www.wikidata.org/entity/Q118945347",
+  "venue": "http://www.wikidata.org/entity/Q100272042",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "San Diego FC",
+  "start": "2025-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1101443",
+  "team": "http://www.wikidata.org/entity/Q21066986",
+  "venue": "http://www.wikidata.org/entity/Q16846942",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Orlando Pride"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q650816",
+  "venue": "http://www.wikidata.org/entity/Q1141174",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Baltimore Orioles",
+  "start": "1992-01-01T00:00:00Z"
+ },
+ {
+  "league": "http://www.wikidata.org/entity/Q1163715",
+  "team": "http://www.wikidata.org/entity/Q670376",
+  "venue": "http://www.wikidata.org/entity/Q1068011",
+  "teamCountry": "http://www.wikidata.org/entity/Q30",
+  "teamLabel": "Arizona Diamondbacks"
+ }
+]
